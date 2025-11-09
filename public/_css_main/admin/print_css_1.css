@@ -1,0 +1,47 @@
+@charset "utf-8";
+/* CSS Document */
+
+	
+	
+	
+/* #main_content article.right_pane div.content div#view_lastLog{
+	padding: 10px;
+	}
+#main_content article.right_pane div.content div#view_lastLog a:last-child{
+	float: right;
+	}
+#main_content article.right_pane div.content div#view_lastLog ul{
+	//background: #999;
+	list-style: none;
+	}
+#main_content article.right_pane div.content div#view_lastLog li:nth-child(odd){
+	//background: #999;
+	//color: #fff;
+	}
+#main_content article.right_pane div.content div#view_lastLog li{
+	color: red;
+	padding: 5px;
+	}
+#main_content article.right_pane div.content div#view_lastLog li:hover{
+	background: #ccc;
+	} */
+	
+ul.log_entries{
+	padding: 10px;
+	}
+ul.log_entries{
+	list-style: none;
+	}
+ul.log_entries li:nth-child(odd){
+	background: #ccc;
+	color: red;
+	border: 1px solid #999;
+	}
+ul.log_entries li{
+	//color: red;
+	padding: 5px;
+	}
+ul.log_entries li:hover{
+	//background: #eee;
+	border: 1px solid #999;
+	}

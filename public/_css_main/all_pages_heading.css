@@ -1,0 +1,822 @@
+
+/*********	RULES FOR HEADING MOBILE SIZE **************/
+/*******************************************************/
+/*******************************************************/
+@media only screen and (max-width: 480px){
+/*disable text sizing on orientation change*/
+html, body, div, section, article, aside, header, hgroup, footer, nav, h1, h2, h3, h4, h5, h6, p, blockquote, address, time, span, em, strong, img, ol, ul, li, figure, canvas, video, th, td, tr {
+	-webkit-text-size-adjust:none;
+	}
+body{
+	width: 90%;
+	margin: 0 auto;
+	/*min-width: 300px;*/
+	min-width: 290px;
+	max-width: 480px;
+	}
+header{
+	height:190px;
+	background: url(../_images/images/Header_BG_Mobile.png) repeat-x;
+	margin: 0 0 2px 0;
+	}
+header h1{
+	font-family: Cardo, Georgia, serif;
+	font-weight:bold;
+	width:100%;
+	background: #fff;
+	color: #000;
+	font-size: 1.5em;
+	text-align: center;
+	margin: 0 auto;
+	border-top:solid 2px orange;
+	border-bottom:solid 2px orange;
+	}
+header #search_box{
+	background:orange;
+	height:90px;
+	width: 100%;
+	right:0;
+	border-top:solid 2px #999;
+	padding:0 5px 0;
+	margin:20px 0 0 0;
+	}
+header .users_profileLargeScreen{
+	display:none;
+	}
+header .users_profile{
+	color:#fff;
+	/*background: brown;*/
+	position: relative;
+	margin: 6px auto;
+	}
+	
+header ul{
+	margin: 0 auto 5px auto;
+	overflow:auto;
+	/*background: green;*/
+	}	
+header ul li{
+	display:inline-block;
+	line-height:35px;
+	/*background: yellow;*/
+	}
+header ul li:hover > a{
+	color: #999;
+	}	
+header a{
+	display: block;
+	color:#fff;
+	margin:0 5px;
+	}
+/****************************/
+header ul.login{
+	position:absolute;
+	width: 94%;
+	//height:60px;
+	overflow: auto;
+	margin-left: 3px;
+	padding: 5px;
+	padding-bottom: 0;
+	background:#999;
+	left: -8000em;
+	z-index: 999;
+	}
+header li:hover ul.login{
+	left: 0;
+	}
+header ul.login li{
+	padding: 5px;
+	line-height: 0;
+	}
+/*header ul.login li a{
+	position: relative;
+	}
+header ul.login li a:after{
+	content: attr(alt);
+	display: block;
+	background: rgba(255, 255, 255, .3);
+	color: #fff;
+	padding: 5px;
+	}*/
+header ul.login li a{
+	position: relative;
+	display: block;
+	width: 160px;
+	height:80px;
+	//background: red;
+	//border: 3px solid red;
+	}
+header ul.login li a img{
+	width: 50%;
+	}
+header ul.login li a p{
+	position: absolute;
+	top: 40%;
+	left: 50%;
+	font-size: 1.2em;
+	}
+	
+header ul.login li input[type=text], header ul.login li input[type=password]{
+	background: #999;
+	width: 90%;
+	padding: .2em .5em .2em .5em;
+	margin: 3px 0;
+	color: #000;
+	border-top: solid 1px #999;
+	border-left: solid 1px #fff;
+	border-right: solid 1px #fff;
+	border-bottom: solid 1px #999;
+    outline:0;
+	}
+header ul.login li input[type=text]:focus, header ul.login li input[type=password]:focus{
+	background: #fff;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+header ul.login li input[type=submit]{
+	width: 100px;
+	background: #ccc; /* IE needs this */
+	color: #999;
+	border: 1px solid #ccc;
+	cursor: pointer;
+	}
+header ul.login li input[type=submit]:hover{
+	border: 1px solid #fff;
+	background: #fff;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+header ul.login li a{
+	display:inline-block;
+	color: #fff;
+	font: .7em Georgia, 'Times New Roman', Times, serif;
+	}
+header ul.login li a:hover{
+	color: #fff;
+	}
+/****************************/
+
+/* Form wrapper styling */
+header .form-wrapper {
+	position:relative;
+    width: 220px;
+	height: 100px;
+	//overflow:auto;
+    padding: 0;
+	margin: 0 auto;
+	/*background:green;*/
+	}
+header span#searchfeild {
+	float:left;
+    width:175px;
+	height:35px;
+	/*background:yellow;*/
+	}
+header span#searchfeild input{
+	outline:0;
+    width:157px;
+    padding:5px 0 0 15px;
+	margin-left:5px;
+    font:1em lucida sans, trebuchet MS, Tahoma, 'helvetica', verdena;
+   font-weight: normal;
+   font-style: italic;
+    background: #eee;
+	border-radius:12px 0 0 12px;
+	box-shadow:
+	0 -2px 2px 0 rgba(199, 199, 199, 0.55),
+	0 1px 1px 0 #fff,
+	0 0 0 0 #fafafa,
+	0 2px 4px 0 #b2b2b2 inset,
+	0 -1px 1px 0 #f2f2f2 inset,
+	0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;
+	}
+header span#searchfeild input:focus{
+	outline:0;
+    background: #fff;
+	box-shadow:
+	0 -2px 2px 0 rgba(199, 199, 199, 0.55),
+	0 1px 1px 0 #fff,
+	0 0 0 0 #fafafa,
+	0 2px 4px 0 #b2b2b2 inset,
+	0 -1px 1px 0 #f2f2f2 inset,
+	0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;
+	}
+	
+header span#searchBTN{
+	width:45px;
+	height:40px;
+/*	background:red;
+*/	}
+header .sb-icon-search, header .sb-search-submit  {
+	padding: 0;
+	margin: 0;
+	display: block;
+	line-height: 30px;
+	width:40px;
+	height:31px;
+	text-align: center;
+	border-radius:0 10px 10px 0;
+	cursor: pointer;
+	}
+header .sb-search-submit /*this class applies to the SUBMIT BUTTON*/{
+	position: absolute;
+	right:10px;
+	
+	background: #fff; /* IE needs this */
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)"; /* IE 8 */
+    filter: alpha(opacity=0); /* IE 5-7 */
+	
+    opacity: 0;
+	border: none;
+	outline: none;
+	width:36px;
+	height:35px;
+	border-radius:0 10px 10px 0;
+	z-index: 1;
+	}
+header .sb-icon-search/*this assigns an icon to the submit button*/ {
+	position: absolute;
+	right:8px;
+	color: #fff;
+	background: #c8c8c8;
+	font-size: 1em;
+	font-family: 'icomoon';
+	speak: none;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	-webkit-font-smoothing: antialiased;
+	}
+header .sb-icon-search:before {
+	content: "\e000";
+	}
+header .BTNleftarrow:before { /* left arrow */
+    content: '';
+	position:absolute;
+    border-width: 8px 8px 8px 0;
+    border-style: solid solid solid none;
+    border-color: transparent #c8c8c8 transparent;
+	right:48px;
+	top:8px;
+	}
+header .BTNleftarrow:hover:before{
+    border-right-color: #c8c8c;
+	}
+header .BTNleftarrow:focus:before,
+header .BTNleftarrow:active:before{
+        border-right-color: #c8c8c;
+	}      
+header .BTNleftarrow::-moz-focus-inner { /* remove extra button spacing for Mozilla Firefox */
+    border: 0;
+    padding: 0;
+	}
+}
+/*******************************************************/
+/*******************************************************/
+
+
+
+
+
+/*********	RULES FOR HEADING TABLET SIZE **************/
+/*******************************************************/
+/*******************************************************/
+@media only screen and (min-width: 481px) and (max-width: 768px){
+body{
+	width: 90%;
+	margin: 0 auto;
+	min-width: 481px;
+	max-width: 768px;
+	}
+header{
+	position: relative;
+	//background: #fff;
+	background: url(../_images/images/Header_BG_Tablet.gif) repeat-x;
+	margin:0 0 2px 0;
+	height:160px;
+	}
+header #logo_box{
+	display:none;
+	}
+header h1{
+	float:left;
+	font-family: Cardo, Georgia, serif;
+	width:auto;
+	font-size: 2.2em;
+	font-weight:bold;
+	margin:50px 10px 0 10px;
+	padding:0;
+	border-top:2px solid orange;
+	border-bottom:2px solid orange;
+/*	background:red;
+*/	}
+header #search_box{
+	position:absolute;
+	background:orange;
+	height:95px;
+	width: 55%;
+	right:0;
+	border-top:solid 2px #999;
+	padding: 0;
+	margin:20px 0 0 0;
+	}
+header .users_profileLargeScreen{
+	display:none;
+	}
+header .users_profile{
+	color:#fff;
+	margin: 6px auto;
+	}
+	
+header ul{
+	margin: 0 auto 5px auto;
+	overflow:auto;
+	}	
+header ul li{
+	display:inline-block;
+	line-height:35px;
+	/*background: yellow;*/
+	}
+header ul li:hover > a{
+	color: #999;
+	}	
+header a{
+	display: block;
+	color:#fff;
+	margin:0 5px;
+	}
+/****************************/
+header ul.login{
+	position:absolute;
+	width: 100%;
+	//height:50px;
+	padding: 0 10px;
+	background:#999;
+	left: -8000em;
+	z-index: 999;
+	}
+header li:hover ul.login{
+	left: 0;
+	}
+header ul.login li{
+	padding: 5px;
+	line-height: 0;
+	}
+header ul.login li a{
+	position: relative;
+	display: block;
+	width: 250px;
+	height:80px;
+	//background: red;
+	//border: 3px solid red;
+	}
+header ul.login li a img{
+	width: 50%;
+	}
+header ul.login li a p{
+	position: absolute;
+	top: 40%;
+	right: 5%;
+	font-size: 1.3em;
+	}
+	
+header ul.login li input[type=text], header ul.login li input[type=password]{
+	background: #999;
+	width: 90%;
+	padding: .2em .5em .2em .5em;
+	margin: 3px 0;
+	color: #000;
+	border-top: solid 1px #999;
+	border-left: solid 1px #fff;
+	border-right: solid 1px #fff;
+	border-bottom: solid 1px #999;
+    outline:0;
+	}
+header ul.login li input[type=text]:focus, header ul.login li input[type=password]:focus{
+	background: #fff;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+header ul.login li input[type=submit]{
+	width: 100px;
+	background: #ccc; /* IE needs this */
+	color: #999;
+	border: 1px solid #ccc;
+	cursor: pointer;
+	}
+header ul.login li input[type=submit]:hover{
+	border: 1px solid #fff;
+	background: #fff;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+header ul.login li a{
+	display: inline-block;
+	color: #fff;
+	font: .7em Georgia, 'Times New Roman', Times, serif;
+	}
+header ul.login li a:hover{
+	color: #fff;
+	}
+/****************************/
+
+/* Form wrapper styling */
+header .form-wrapper {
+	position:relative;
+    width: 220px;
+	height: 100px;
+	//overflow:auto;
+    padding: 0;
+	margin: 0 auto;
+/*	background:green;
+*/	}
+header span#searchfeild {
+	float:left;
+    width:175px;
+	height:35px;
+/*	background:yellow;
+*/	}
+header span#searchfeild input{
+	outline:0;
+    width:157px;
+    padding:5px 0 0 15px;
+	margin-left:5px;
+    font:1em lucida sans, trebuchet MS, Tahoma, 'helvetica', verdena;
+   font-weight: normal;
+   font-style: italic;
+    background: #eee;
+	border-radius:12px 0 0 12px;
+	box-shadow:
+	0 -2px 2px 0 rgba(199, 199, 199, 0.55),
+	0 1px 1px 0 #fff,
+	0 0 0 0 #fafafa,
+	0 2px 4px 0 #b2b2b2 inset,
+	0 -1px 1px 0 #f2f2f2 inset,
+	0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;
+	}
+header span#searchfeild input:focus{
+	outline:0;
+    background: #fff;
+	box-shadow:
+	0 -2px 2px 0 rgba(199, 199, 199, 0.55),
+	0 1px 1px 0 #fff,
+	0 0 0 0 #fafafa,
+	0 2px 4px 0 #b2b2b2 inset,
+	0 -1px 1px 0 #f2f2f2 inset,
+	0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;
+	}
+	
+header span#searchBTN{
+	width:45px;
+	height:40px;
+/*	background:red;
+*/	}
+header .sb-icon-search, header .sb-search-submit  {
+	padding: 0;
+	margin: 0;
+	display: block;
+	line-height: 30px;
+	width:40px;
+	height:31px;
+	text-align: center;
+	border-radius:0 10px 10px 0;
+	cursor: pointer;
+	}
+header .sb-search-submit /*this class applies to the SUBMIT BUTTON*/{
+	position: absolute;
+	right:10px;
+	
+	background: #fff; /* IE needs this */
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+	/* IE 8 */
+    filter: alpha(opacity=0); /* IE 5-7 */
+	
+    opacity: 0;
+	border: none;
+	outline: none;
+	width:36px;
+	height:35px;
+	border-radius:0 10px 10px 0;
+	z-index: 1;
+	}
+header .sb-icon-search/*this assigns an icon to the submit button*/ {
+	position: absolute;
+	right:8px;
+	color: #fff;
+	background: #c8c8c8;
+	font-size: 1em;
+	font-family: 'icomoon';
+	speak: none;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	-webkit-font-smoothing: antialiased;
+	}
+header .sb-icon-search:before {
+	content: "\e000";
+	}
+header .BTNleftarrow:before { /* left arrow */
+    content: '';
+	position:absolute;
+    border-width: 8px 8px 8px 0;
+    border-style: solid solid solid none;
+    border-color: transparent #c8c8c8 transparent;
+	right:48px;
+	top:8px;
+	}
+header .BTNleftarrow:hover:before{
+    border-right-color: #c8c8c;
+	}
+header .BTNleftarrow:focus:before,
+header .BTNleftarrow:active:before{
+        border-right-color: #c8c8c;
+	}      
+header .BTNleftarrow::-moz-focus-inner { /* remove extra button spacing for Mozilla Firefox */
+    border: 0;
+    padding: 0;
+	}
+}
+/*******************************************************/
+/*******************************************************/
+
+
+
+
+
+/*********	RULES FOR HEADING DESKTOP SIZE *************/
+/*******************************************************/
+/*******************************************************/
+@media only screen and (min-width: 769px){
+body{
+	width: 80%;
+	margin: 0 auto;
+	min-width: 1024px;
+	max-width: 1280px;
+	}
+header{
+	position: relative;
+	background:url(../_images/images/Header_BG.png) repeat-x;
+	margin:0 0 2px 0;
+	padding:0;
+	height:160px;
+	}
+#logo_box{
+	float:left;
+	background: url('../_images/atl_logo.png') no-repeat;
+	width: 150px;
+	height: 110px;
+	margin-left:40px;
+	border:solid 2px #999;
+	border-top:none;
+	border-radius:0 0 10px 10px;
+	z-index:999;
+	}
+header h1{
+	float:left;
+	font-family: Cardo, Georgia, serif;
+	width: 350px;
+	height: auto;
+	font-size: 3.2em;
+	margin:40px 10px 0 10px;
+	/*background:red;*/
+	}
+header #search_box{
+	position:absolute;
+	background:orange;
+	height:50px;
+	width:auto;
+	bottom:50%;
+	right:0;
+	border:solid 2px #999;
+	border-right:none;
+	padding:0 0 0 5px;
+	}
+header .users_profileLargeScreen{
+	color:#fff;
+	margin: 6px auto;
+	}
+header .users_profile{
+	display:none;
+	}
+	
+header ul{
+	height:30px;
+	}
+header ul li{
+	display:inline-block;
+	position: relative;
+	}
+header ul li:hover > a{
+	color: #999;
+	}	
+header a{
+	height:50px;
+	color:#fff;
+	margin:0 5px;
+	}
+/****************************/
+header ul.login{
+	position:absolute;
+	float: none;
+	width: auto;
+	height:100px;
+	padding: 0 10px;
+	background:#999;
+	left: -8000em;
+	}
+header li:hover ul.login{
+	left: 0;
+	}
+header ul.login li{
+	width: auto;
+	height: auto;
+	padding: 7px 0;
+	line-height: 0;
+	}
+header ul.login li a.desktop_editProfile{
+	position: relative;
+	display: block;
+	width: 100px;
+	height:80px;
+	//background: red;
+	//border: 1px solid red;
+	}
+header ul.login li a.desktop_editProfile:hover:after{
+	content: attr(title);
+	display: block;
+	width: 90px;
+	position: absolute;
+	right: 0;
+	top: 0;
+	//line-height: 10px;
+	background: rgba(255, 255, 255, .7);
+	color: #000;
+    font: 1em 'Cantarell', sans-serif, helvetica;
+	font-weight: bold;
+	text-align: center;
+	padding: 5px;
+	z-index: 500;
+	}
+
+header ul.login li input[type=text], header ul.login li input[type=password]{
+	background: #999;
+	width: 200px;
+	padding: .2em .5em .2em .5em;
+	margin: 3px 0;
+	color: #000;
+	border-top: solid 1px #999;
+	border-left: solid 1px #fff;
+	border-right: solid 1px #fff;
+	border-bottom: solid 1px #999;
+    outline:0;
+	}
+header ul.login li input[type=text]:focus, header ul.login li input[type=password]:focus{
+	background: #fff;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+header ul.login li input[type=submit]{
+	width: 80px;
+	background: #ccc; /* IE needs this */
+	color: #000;
+	border: 1px solid #ccc;
+	cursor: pointer;
+	}
+header ul.login li input[type=submit]:hover{
+	border: 1px solid #fff;
+	background: #fff;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+header ul.login li a.desktop_forgotPW{
+	font: .7em Georgia, 'Times New Roman', Times, serif;
+	}
+header ul.login li a:hover{
+	color: #fff;
+	}
+/****************************/
+
+/* Search field form wrapper styling */
+header span#searchfeild {
+	float:left;
+    width:190px;
+	height:30px;
+	}
+header span#searchfeild input{
+	outline:0;
+    width:157px;
+	height:20px;
+    padding:5px 0 0 15px;
+    font:1em lucida sans, trebuchet MS, Tahoma, 'helvetica', verdena;
+   font-weight: normal;
+   font-style: italic;
+    background: #eee;
+	border-radius:12px 0 0 12px;
+	box-shadow:
+	0 -2px 2px 0 rgba(199, 199, 199, 0.55),
+	0 1px 1px 0 #fff,
+	0 0 0 0 #fafafa,
+	0 2px 4px 0 #b2b2b2 inset,
+	0 -1px 1px 0 #f2f2f2 inset,
+	0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;
+	}
+header span#searchfeild input:focus{
+	outline:0;
+    background: #fff;
+	box-shadow:
+	0 -2px 2px 0 rgba(199, 199, 199, 0.55),
+	0 1px 1px 0 #fff,
+	0 0 0 0 #fafafa,
+	0 2px 4px 0 #b2b2b2 inset,
+	0 -1px 1px 0 #f2f2f2 inset,
+	0 15px 15px 0 rgba(41, 41, 41, 0.09) inset;
+	}
+	
+header span#searchBTN{
+	float:left;
+	width:40px;
+	height:35px;
+	}
+header .sb-icon-search, header .sb-search-submit  {
+	padding: 0;
+	margin: 0;
+	display: block;
+	line-height: 30px;
+	width:40px;
+	height:30px;
+	text-align: center;
+	border-radius:0 10px 10px 0;
+	cursor: pointer;
+	}
+header .sb-search-submit /*this class applies to the SUBMIT BUTTON*/{
+	position: absolute;
+	right:20px;
+	
+	background: #fff; /* IE needs this */
+	-ms-filter: "progid:DXImageTransform.Microsoft.Alpha(Opacity=0)";
+	/* IE 8 */
+    filter: alpha(opacity=0); /* IE 5-7 */
+	
+    opacity: 0;
+	border: none;
+	outline: none;
+	width:36px;
+	height:35px;
+	border-radius:0 10px 10px 0;
+	z-index: 1;
+	}
+header .sb-icon-search/*this assigns an icon to the submit button*/ {
+	position: absolute;
+	right:18px;
+	color: #fff;
+	background: #c8c8c8;
+	font-size: 1em;
+	font-family: 'icomoon';
+	speak: none;
+	font-style: normal;
+	font-weight: normal;
+	font-variant: normal;
+	text-transform: none;
+	-webkit-font-smoothing: antialiased;
+	}
+header .sb-icon-search:before {
+	content: "\e000";
+	}
+header .BTNleftarrow:before { /* left arrow */
+    content: '';
+	position:absolute;
+    border-width: 8px 8px 8px 0;
+    border-style: solid solid solid none;
+    border-color: transparent #c8c8c8 transparent;
+	right:58px;
+	top:16px;
+	}
+header .BTNleftarrow:hover:before{
+    border-right-color: #c8c8c;
+	}
+header .BTNleftarrow:focus:before,
+header .BTNleftarrow:active:before{
+        border-right-color: #c8c8c;
+	}      
+header .BTNleftarrow::-moz-focus-inner { /* remove extra button spacing for Mozilla Firefox */
+    border: 0;
+    padding: 0;
+	}
+/*******************************************************/
+/*******************************************************/
+
+}

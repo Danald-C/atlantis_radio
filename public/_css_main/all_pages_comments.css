@@ -1,0 +1,657 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* mobile styles */
+@media only screen and (max-width: 480px){
+	
+/* RULES FOR THE NUMBER OF COMMENTS */
+.numOF_comments{
+	background: #999;
+	color: #fff;
+	font: 2em lucida sans, trebuchet MS, 'helvetica', verdena;
+	margin: 0;
+	padding: 5px;
+	}
+.numOF_comments + span{
+	font-style: italic;
+	}
+
+/*********	COMMENT	OUTER LAYOUT / PARENT CONTAINER	*********/
+#comment{
+	width: auto;
+	overflow: auto;
+	margin: 0 0 30px 0;
+    font: .9em lucida sans, trebuchet MS, 'helvetica', verdena;
+	/*background: yellow;*/
+	}
+#comment section{
+	background: #fff;
+	padding: 20px;
+	border: 1px solid #ccc;
+	}
+#comment section h2{
+	font-size: 1em;
+	}
+	
+#comment section.sect_1 form{
+	background: #ccc;
+	width: 80%;
+	border: solid 1px #999;
+	margin: 20px 0;
+	padding: 20px;
+	}
+#comment section.sect_1 input[type=text], #comment section.sect_1 textarea, #comment section.sect_1 input[type=password]{
+	margin: 5px 0;
+	padding: 10px 15px;
+	width: 70%;
+	background: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+    outline:0;
+	}
+#comment section.sect_1 input[type=submit]{
+	margin: 5px 0;
+	padding: 10px 15px;
+	width: 80%;
+	background: #999;
+	color: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+	cursor: pointer;
+    outline:0;
+	}
+#comment section.sect_1 input[type=submit]:hover{
+	border: 1px solid #666;
+	background: #666;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+#comment section.sect_1 h4{
+	display: block;
+	background: #fff;
+	padding: 10px;
+	}
+#comment section.sect_1 strong{
+	display: block;
+	margin: 30px;
+	}
+	
+#comment section.sect_1 .notAuser{
+	border: 1px red solid;
+	margin: 20px 0;
+	padding: 20px;
+	width: 80%;
+	line-height: 30px;
+	//height: 50px;
+	background: #ccc;
+	}
+#comment section.sect_1 .notAuser a{
+	background: red;
+	color: #fff;
+	line-height: 15px;
+	margin-left: 10px;
+	padding: 10px 20px;
+	}
+#comment section.all_comments{
+	//background: yellow;
+	overflow: auto;
+	}
+/*************************************************************/
+	
+/**************************************/
+/***	COMMENTS STRUCTURE/LAYOUT	***/
+#comment section.all_comments ul{
+    font: .9em 'Cantarell', sans-serif, helvetica;
+	//background: red;
+	list-style-type: none;
+	overflow: auto;
+	margin-bottom: 20px;
+	}
+	
+#comment section.all_comments li.profile_pic{
+	height: 40px;
+	}
+#comment section.all_comments li.profile_pic img{
+	border-radius: 25px 25px 25px 25px;
+	}
+#comment section.all_comments li.group_commentANDreply{
+	background: #ccc;
+	width: 100%;
+	height: 100%;
+	}
+	
+#comment section.all_comments li article.username{
+	background: #666;
+	height: 100%;
+	overflow: auto;
+	}
+#comment section.all_comments li article.username span:first-child{
+	float: left;
+	//background: grey;
+	color: #ccc;
+	padding: 10px;
+	display: block;
+	}
+#comment section.all_comments li article.username span:last-child{
+	float: right;
+	display: block;
+	background: #fff;
+	border: 1px solid #666;
+	}
+#comment section.all_comments li article.username span p.likes, #comment section.all_comments li article.username span p.num_of_likes{
+	float: left;
+	}
+#comment section.all_comments li article.username span p.likes{
+	width: 50px;
+	height: 50px;
+	//padding: 17px 10px;
+	}
+#comment section.all_comments li article.username span p.num_of_likes{
+	background: url(../_images/likes_box.png) no-repeat;
+	background-position: 2px 5px;
+	color: #0284fe;
+	width: 72px;
+	height: 50px;
+	//padding: 10px;
+	}
+#comment section.all_comments li article.username span p.num_of_likes p.like_num{
+	width: 40px;
+	margin: 9px 0 0 10px;
+	text-align: center;
+	}
+#comment section.all_comments li article.username span p.num_of_likes p.like_word{
+	font-size: .7em;
+	width: 40px;
+	margin: 2px 0 0 10px;
+	text-align: center;
+	}
+#comment section.all_comments li article.username span p.likes{
+	cursor: pointer;
+	}
+	
+#comment section.all_comments li article.date_posted{
+	//background: lavender;
+	padding: 10px;
+	clear: both;
+	}
+	
+#comment section.all_comments li article.comment{
+	padding:10px;
+	//background: #000;
+	}
+#comment section.all_comments li article.comment h4{
+	font-weight: normal;
+	}
+#comment section.all_comments li article.comment ul{
+    font-size: .8em;
+	list-style-type: none;
+	background: #fff;
+	margin: 10px 0;
+	padding: 5px 20px;
+	}
+#comment section.all_comments li article.comment li{
+	float: left;
+	width: 100%;
+	margin: 5px 0;
+	margin-right: 15px;
+	}
+/*********************/
+	
+}
+
+
+
+
+/* tablet styles */
+@media only screen and (min-width: 481px) and (max-width: 768px){
+
+.numOF_comments{
+	background: #999;
+	color: #fff;
+	font: 2em lucida sans, trebuchet MS, 'helvetica', verdena;
+	margin: 0;
+	padding: 5px;
+	}
+.numOF_comments + span{
+	font-style: italic;
+	}
+
+/*********	COMMENT	OUTER LAYOUT / PARENT CONTAINER	*********/
+#comment{
+	width: auto;
+	overflow: auto;
+	margin:0 0 30px 0;
+    font: .9em lucida sans, trebuchet MS, 'helvetica', verdena;
+	/*background: yellow;*/
+	}
+#comment section{
+	background:#fff;
+	padding:20px;
+	border:1px solid #ccc;
+	}
+#comment section h2{
+	font-size: 1.1em;
+	}
+	
+#comment section.sect_1 form{
+	background: #ccc;
+	width: 80%;
+	border: solid 1px #999;
+	margin: 20px 0;
+	padding: 20px;
+	}
+#comment section.sect_1 input[type=text], #comment section.sect_1 textarea, #comment section.sect_1 input[type=password]{
+	margin: 5px 0;
+	padding: 10px 15px;
+	width: 300px;
+	background: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+    outline:0;
+	}
+#comment section.sect_1 input[type=submit]{
+	margin: 5px 0;
+	padding: 10px 15px;
+	width: 332px;
+	background: #999;
+	color: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+	cursor: pointer;
+    outline:0;
+	}
+#comment section.sect_1 input[type=submit]:hover{
+	border: 1px solid #666;
+	background: #666;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+#comment section.sect_1 h4{
+	display: block;
+	background: #fff;
+	padding: 10px;
+	}
+#comment section.sect_1 strong{
+	display: block;
+	margin: 30px;
+	}
+	
+#comment section.sect_1 .notAuser{
+	border: 1px red solid;
+	margin: 20px 0;
+	padding: 20px;
+	width: 80%;
+	//height: 50px;
+	background: #ccc;
+	}
+#comment section.sect_1 .notAuser a{
+	background: red;
+	color: #fff;
+	line-height: 15px;
+	margin-left: 10px;
+	padding: 10px 20px;
+	}
+#comment section.all_comments{
+	height: 100%;
+	//background: green;
+	}
+/*************************************************************/
+	
+/**************************************/
+/***	COMMENTS STRUCTURE/LAYOUT	***/
+#comment section.all_comments ul{
+	//background: red;
+    font: .9em 'Cantarell', sans-serif, helvetica;
+	list-style-type: none;
+	overflow: auto;
+	margin-bottom: 20px;
+	}
+	
+#comment section.all_comments li.profile_pic{
+	float: left;
+	height: 100px;
+	}
+#comment section.all_comments li.profile_pic img{
+	border-radius: 25px 25px 25px 25px;
+	}
+#comment section.all_comments li.group_commentANDreply{
+	background: #ccc;
+	float: right;
+	width: 89.7%;
+	height: 100%;
+	}
+	
+#comment section.all_comments li article.username{
+	background: #666;
+	height: 100%;
+	overflow: auto;
+	}
+#comment section.all_comments li article.username span:first-child{
+	float: left;
+	//background: grey;
+	color: #ccc;
+	padding: 10px;
+	display: block;
+	}
+#comment section.all_comments li article.username span:last-child{
+	float: right;
+	display: block;
+	background: #fff;
+	border: 1px solid #666;
+	}
+#comment section.all_comments li article.username span p.likes, #comment section.all_comments li article.username span p.num_of_likes{
+	float: left;
+	}
+#comment section.all_comments li article.username span p.likes{
+	width: 50px;
+	height: 50px;
+	//padding: 17px 10px;
+	}
+#comment section.all_comments li article.username span p.num_of_likes{
+	background: url(../_images/likes_box.png) no-repeat;
+	background-position: 2px 5px;
+	color: #0284fe;
+	width: 72px;
+	height: 50px;
+	//padding: 10px;
+	}
+#comment section.all_comments li article.username span p.num_of_likes p.like_num{
+	width: 40px;
+	margin: 9px 0 0 10px;
+	text-align: center;
+	}
+#comment section.all_comments li article.username span p.num_of_likes p.like_word{
+	font-size: .7em;
+	width: 40px;
+	margin: 2px 0 0 10px;
+	text-align: center;
+	}
+#comment section.all_comments li article.username span p.likes{
+	cursor: pointer;
+	}
+	
+#comment section.all_comments li article.date_posted{
+	//background: lavender;
+	padding: 10px;
+	clear: both;
+	}
+	
+#comment section.all_comments li article.comment{
+	padding:10px;
+	//background: #000;
+	}
+#comment section.all_comments li article.comment h4{
+	font-weight: normal;
+	}
+#comment section.all_comments li article.comment ul{
+    font-size: .8em;
+	list-style-type: none;
+	background: #fff;
+	margin: 10px 0;
+	padding: 10px 20px;
+	}
+#comment section.all_comments li article.comment li{
+	float: left;
+	width: 45%;
+	/* Just Right & Bottom*/
+	margin: 0 0 10px 15px;
+	}
+#comment section.all_comments li article.comment li:last-child{
+	margin-right: 0;
+	}
+/*********************/
+}
+
+
+
+
+/* desktop */
+@media only screen and (min-width: 769px){
+	
+/* RULES FOR THE NUMBER OF COMMENTS */
+.count_AllComments{
+	background: #999;
+	color: #fff;
+	font: 3em lucida sans, trebuchet MS, 'helvetica', verdena;
+	margin: 0;
+	padding: 10px;
+	}
+.count_AllComments + span{
+	font-style: italic;
+	}
+
+/*********	COMMENT	OUTER LAYOUT / PARENT CONTAINER	*********/
+#comment{
+	//overflow: auto;
+	margin: 0 0 30px 0;
+	/*background: yellow;*/
+	}
+#comment section{
+	background: #fff;
+	padding: 20px;
+    font: .9em lucida sans, trebuchet MS, 'helvetica', verdena;
+	border: 1px solid #ccc;
+	}
+#comment section h2{
+	font-size: 1.2em;
+	}
+	
+#comment section.sect_1 form{
+	background: #ccc;
+	width: 60%;
+	border: solid 1px #999;
+	margin: 20px 0;
+	padding: 20px;
+	}
+#comment section.sect_1 input[type=text], #comment section.sect_1 textarea, #comment section.sect_1 input[type=password]{
+	margin: 5px 0;
+	padding: 10px 15px;
+	width: 300px;
+	background: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+    outline:0;
+	}
+#comment section.sect_1 input[type=submit]{
+	margin: 5px 0;
+	padding: 10px 15px;
+	width: 332px;
+	background: #999;
+	color: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+	cursor: pointer;
+    outline:0;
+	}
+#comment section.sect_1 input[type=submit]:hover{
+	border: 1px solid #666;
+	background: #666;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+#comment section.sect_1 h4{
+	display: block;
+	background: #fff;
+	padding: 10px;
+	}
+#comment section.sect_1 strong{
+	display: block;
+	margin: 30px;
+	}
+	
+#comment section.sect_1 .notAuser{
+	border: 1px red solid;
+	margin: 20px 0;
+	padding: 20px;
+	width: 60%;
+	//height: 50px;
+	background: #ccc;
+	}
+#comment section.sect_1 .notAuser a{
+	background: red;
+	color: #fff;
+	line-height: 15px;
+	margin-left: 20px;
+	padding: 10px 20px;
+	}
+
+#comment section.all_comments{
+	height: 100%;
+	//background: green;
+	}
+/*************************************************************/
+
+/**************************************/
+/***	COMMENTS STRUCTURE/LAYOUT	***/
+#comment section.all_comments ul{
+	//background: red;
+    font: .9em 'Cantarell', sans-serif, helvetica;
+	list-style-type: none;
+	width: 90%;
+	margin: 0 auto;
+	overflow: auto;
+	margin-bottom: 20px;
+	}
+	
+#comment section.all_comments li.profile_pic{
+	float: left;
+	//height: 41px;
+	}
+#comment section.all_comments li.profile_pic img{
+	border-radius: 25px 25px 25px 25px;
+	}
+#comment section.all_comments li.group_commentANDreply{
+	background: #ccc;
+	float: right;
+	width: 94.9%;
+	height: 100%;
+	}
+	
+#comment section.all_comments li article.username{
+	background: #666;
+	height: 100%;
+	overflow: auto;
+	}
+#comment section.all_comments li article.username span:first-child{
+	float: left;
+	//background: grey;
+	color: #ccc;
+	padding: 10px;
+	display: block;
+	}
+#comment section.all_comments li article.username span:last-child{
+	display: block;
+	float: right;
+	background: #fff;
+	border: 1px solid #666;
+	}
+#comment section.all_comments li article.username span p.likes, #comment section.all_comments li article.username span p.num_of_likes{
+	float: left;
+	}
+#comment section.all_comments li article.username span p.likes{
+	width: 50px;
+	height: 50px;
+	//padding: 17px 10px;
+	}
+#comment section.all_comments li article.username span p.num_of_likes{
+	background: url(../_images/likes_box.png) no-repeat;
+	background-position: 2px 5px;
+	color: #0284fe;
+	width: 72px;
+	height: 50px;
+	//padding: 10px;
+	}
+#comment section.all_comments li article.username span p.num_of_likes p.like_num{
+	width: 40px;
+	margin: 9px 0 0 10px;
+	text-align: center;
+	}
+#comment section.all_comments li article.username span p.num_of_likes p.like_word{
+	font-size: .7em;
+	width: 40px;
+	margin: 2px 0 0 10px;
+	text-align: center;
+	}
+#comment section.all_comments li article.username span p.likes{
+	cursor: pointer;
+	}
+	
+#comment section.all_comments li article.date_posted{
+	//background: lavender;
+	padding: 10px;
+	clear: both;
+	}
+	
+/*** Comments ***/
+#comment section.all_comments li article.comment{
+	padding:10px;
+	//background: #000;
+	}
+#comment section.all_comments li article.comment h4{
+	font-weight: normal;
+	}
+	
+/*** Replies ***/
+#comment section.all_comments li article.comment ul{
+    font-size: .8em;
+	list-style-type: none;
+	background: #fff;
+	width: auto;
+	margin: 10px 0;
+	padding: 10px 20px;
+	}
+#comment section.all_comments li article.comment li{
+	float: left;
+	//background: green;
+	width: 25%;
+	margin: 0 0 10px 15px;
+	}
+#comment section.all_comments li article.comment li:last-child{
+	margin-right: 0;
+	}
+/**************************************/
+
+/* Applies to the show less or more link's container */
+#comment section#sect_4{
+	padding: 0;
+	}
+#comment section#sect_4 a.prevORnext{
+	float: left;
+	display: block;
+	background: #fff;
+	width: 48.1%;
+	padding: 15px 10.1px;
+	text-align: center;
+    transition: background-color 0.5s ease-out;
+    -o-transition: background-color 0.5s ease-out;
+    -moz-transition: background-color 0.5s ease-out;
+    -webkit-transition: background-color 0.5s ease-out;
+	}
+#comment section#sect_4 a.prevORnext:hover{
+	background: #ccc;
+	color: #000;
+	}
+#comment section#sect_4 .next_prev_sep{
+	display: none;
+	}
+/* #comment section#sect_4{
+	}
+#comment section#sect_4:hover{
+	}
+#comment section#sect_4 div.view_lessORmore_comments_link{
+	text-align:right;
+	//background: brown;
+	margin: 0 auto;
+	padding:10px;
+	padding-right: 5%;
+	width: auto;
+	} */
+
+}

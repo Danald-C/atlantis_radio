@@ -1,0 +1,282 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*********	RULES FOR FOOTER MOBILE SIZE **************/
+/*******************************************************/
+/*******************************************************/
+@media only screen and (max-width: 480px){
+/*disable text sizing on orientation change*/
+html, body, div, section, article, aside, header, hgroup, footer, nav, h1, h2, h3, h4, h5, h6, p, blockquote, address, time, span, em, strong, img, ol, ul, li, figure, canvas, video, th, td, tr {
+	-webkit-text-size-adjust:none;
+	}
+#footer{
+	background: url(../_images/radio-station-mic_footer_mob.gif) no-repeat #fff  50% 0%;
+	overflow: auto;
+	border-top: 3px solid #999;
+	margin-bottom: 0;
+	}
+#footer section{
+	width: auto;
+	color: #999;
+	overflow: auto;
+	padding: 4%;
+    font: .9em lucida sans, trebuchet MS, 'helvetica', verdena;
+	line-height:1.5em;
+	}
+	
+#footer section.sect_1{
+	color: #fff;
+	}
+#footer section.sect_1 h3{
+	width: 250px;
+	line-height: 40px;
+	font-size: 2em;
+	margin-top: 5px;
+	padding-left: 10px;
+	border-left: 3px solid #fff;
+	}
+#footer section.sect_1 p{
+	width: 240px;
+	background: #999;
+	margin-top: 20px;
+	padding: 5px;
+	}
+
+#footer section.sect_2{
+	display: none;
+}
+
+#footer section.sect_3{
+	margin-top: 25px;
+	}
+
+#footer section.sect_4{
+	}
+#footer section.sect_4 a{
+	float: left;
+	display: block;
+	background: #999;
+	width: 45%;
+	height: 50px;
+	padding: 5px;
+	//text-align: center;
+	//text-decoration: none;
+	color: #fff;
+	border: 1px solid #999;
+	}
+#footer section.sect_4 a:first-child{
+	background-image: url(../_images/icon_facebook.png);
+	background-repeat: no-repeat;
+	background-position: 7px 7px;
+	border-radius:0 0 0 10px;
+	}
+#footer section.sect_4 a:last-child{
+	background-image: url(../_images/icon_twitter.png);
+	background-repeat: no-repeat;
+	background-position: 7px 7px;
+	border-radius:0 10px 0 0;
+	}
+#footer section.sect_4 a span{
+	display: block;
+	//border: 1px solid red;
+	margin: 12px 0 0 55px;
+	}
+	
+#copy_right{
+	//height: 20px;
+	padding: 20px;
+	color: #fff;
+    font: .8em lucida sans, trebuchet MS, Tahoma, 'helvetica', verdena;
+	background:#999;
+	margin:0 0 30px 0;
+	}
+}
+/*******************************************************/
+/*******************************************************/
+
+
+
+
+
+/*********	RULES FOR FOOTER TABLET SIZE **************/
+/*******************************************************/
+/*******************************************************/
+@media only screen and (min-width: 481px) and (max-width: 768px){
+#footer{
+	background: url(../_images/radio-station-mic_footer_tab.gif) no-repeat #fff  50% 0%;
+	overflow: auto;
+	border-top: 3px solid #999;
+	margin-bottom: 0;
+	}
+#footer section{
+	color: #999;
+	float: left;
+	padding: 4%;
+    font: .9em lucida sans, trebuchet MS, Tahoma, 'helvetica', verdena;
+	line-height:1.5em;
+	}
+#footer section:nth-child(2n){
+	margin-right: .5%;
+	}
+	
+#footer section.sect_1{
+	//width: 100%;
+	color: #fff;
+	}
+#footer section.sect_1 h3{
+	width: 250px;
+	line-height: 60px;
+	font-size: 2.5em;
+	margin-top: 10px;
+	padding-left: 10px;
+	border-left: 5px solid #fff;
+	}
+#footer section.sect_1 p{
+	width: 240px;
+	background: #999;
+	margin-top: 20px;
+	padding: 5px;
+	}
+
+#footer section.sect_2{
+	display: none;
+}
+
+#footer section.sect_3{
+	width: 65%;
+	margin: 25px 15px 0 0;
+	}
+
+#footer section.sect_4{
+	margin-top: 25px;
+	}
+#footer section.sect_4 a{
+	display: block;
+	background: #999;
+	width: 50px;
+	height: 80px;
+	padding: 5px;
+	text-align: center;
+	text-decoration: none;
+	color: #fff;
+	border: none;
+	}
+#footer section.sect_4 a:first-child{
+	background-image: url(../_images/icon_facebook.png);
+	background-repeat: no-repeat;
+	background-position: 7px 3px;
+	border-radius:0 10px 0 0;
+	}
+#footer section.sect_4 a:last-child{
+	background-image: url(../_images/icon_twitter.png);
+	background-repeat: no-repeat;
+	background-position: 7px 3px;
+	border-radius:0 0 0 10px;
+	}
+#footer section.sect_4 a span{
+	display: block;
+	//border: 1px solid red;
+	margin-top: 45px;
+	}
+	
+#copy_right{
+	height: 20px;
+	padding: 20px;
+	color: #fff;
+    font: .8em lucida sans, trebuchet MS, Tahoma, 'helvetica', verdena;
+	background:#999;
+	margin:0 0 30px 0;
+	}
+}
+/*******************************************************/
+/*******************************************************/
+
+
+
+
+
+/*********	RULES FOR FOOTER DESKTOP SIZE *************/
+/*******************************************************/
+/*******************************************************/
+@media only screen and (min-width: 769px){
+#footer{
+	background: url(../_images/radio-station-mic_footer.gif) no-repeat #fff;
+	overflow: auto;
+	border-top: 3px solid #999;
+	margin-bottom: 0;
+	}
+#footer section{
+	color: #999;
+	float: left;
+	width: 25%;
+	margin-right: .5%;
+	padding: 2%;
+    font: .9em lucida sans, trebuchet MS, 'helvetica', verdena;
+	line-height:1.5em;
+	}
+	
+#footer section.sect_1{
+	color: #fff;
+	}
+#footer section.sect_1 h3{
+	width: 250px;
+	line-height: 60px;
+	font-size: 3em;
+	margin-top: 10px;
+	padding-left: 10px;
+	border-left: 5px solid #fff;
+	}
+#footer section.sect_1 p{
+	width: 240px;
+	background: #999;
+	margin-top: 20px;
+	padding: 5px;
+	}
+	
+#footer section.sect_4{
+	width: 5%;
+	margin-right: 0%;
+	}
+#footer section.sect_4 a{
+	display: block;
+	background-color: #999;
+	width: 50px;
+	height: 80px;
+	padding: 5px;
+	border: 2px solid #999;
+	text-align: center;
+	text-decoration: none;
+	color: #fff;
+	//border: none;
+	}
+#footer section.sect_4 a:first-child{
+	background-image: url(../_images/icon_facebook.png);
+	background-repeat: no-repeat;
+	background-position: 7px 3px;
+	border-radius:0 10px 0 0;
+	}
+#footer section.sect_4 a:last-child{
+	background-image: url(../_images/icon_twitter.png);
+	background-repeat: no-repeat;
+	background-position: 7px 3px;
+	border-radius:0 0 0 10px;
+	}
+#footer section.sect_4 a span{
+	display: block;
+	//border: 1px solid red;
+	margin-top: 45px;
+	}
+	
+#copy_right{
+	height: 20px;
+	padding: 20px;
+	color: #fff;
+    font: .8em lucida sans, trebuchet MS, Tahoma, 'helvetica', verdena;
+	background:#999;
+	margin:0 0 30px 0;
+	}
+/*******************************************************/
+/*******************************************************/
+
+}
+

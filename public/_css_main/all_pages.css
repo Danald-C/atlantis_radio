@@ -1,0 +1,420 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*Fonts*/
+@font-face {
+	font-family: 'Cantarell';
+	src: url('../_fonts/Cantarell-Regular-webfont.eot');
+	src: url('../_fonts/Cantarell-Regular-webfont.eot?#iefix') format('embedded-opentype'), url('../_fonts/Cantarell-Regular-webfont.woff') format('woff'), url('../_fonts/Cantarell-Regular-webfont.ttf') format('truetype'), url('../_fonts/Cantarell-Regular-webfont.svg#webfont9UOzsjXz') format('svg');
+	font-weight: normal;
+	font-style:normal;
+}
+
+@font-face {
+	font-family: 'Cantarell';
+	src: url('../_fonts/Cantarell-Oblique-webfont.eot');
+	src: url('../_fonts/Cantarell-Oblique-webfont.eot?#iefix') format('embedded-opentype'), url('../_fonts/Cantarell-Oblique-webfont.woff') format('woff'), url('../_fonts/Cantarell-Oblique-webfont.ttf') format('truetype'), url('../_fonts/Cantarell-Oblique-webfont.svg#webfontRl4nowrT') format('svg');
+	font-weight: normal;
+	font-style:italic;
+}
+
+@font-face {
+	font-family: 'Cantarell';
+	src: url('../_fonts/Cantarell-Bold-webfont.eot');
+	src: url('../_fonts/Cantarell-Bold-webfont.eot?#iefix') format('embedded-opentype'), url('../_fonts/Cantarell-Bold-webfont.woff') format('woff'), url('../_fonts/Cantarell-Bold-webfont.ttf') format('truetype'), url('../_fonts/Cantarell-Bold-webfont.svg#webfontKr2CkGZp') format('svg');
+	font-weight: bold;
+	font-style:normal;
+}
+
+@font-face {
+	font-family: 'Cantarell';
+	src: url('../_fonts/Cantarell-BoldOblique-webfont.eot');
+	src: url('../_fonts/Cantarell-BoldOblique-webfont.eot?#iefix') format('embedded-opentype'), url('../_fonts/Cantarell-BoldOblique-webfont.woff') format('woff'), url('../_fonts/Cantarell-BoldOblique-webfont.ttf') format('truetype'), url('../_fonts/Cantarell-BoldOblique-webfont.svg#webfontQ1aSR0ux') format('svg');
+	font-weight: bold;
+	font-style:italic;
+}
+
+@font-face {
+	font-family: "Cardo";
+	src: url("../_fonts/Cardo99s-webfont.eot");
+	src: url("../_fonts/Cardo99s-webfont.eot?#iefix") format("embedded-opentype"), url("../_fonts/Cardo99s-webfont.woff") format("woff"), url("../_fonts/Cardo99s-webfont.ttf") format("truetype"), url("../_fonts/Cardo99s-webfont.svg#webfontQ5EXXZTZ") format("svg");
+	font-weight: normal;
+	font-style: normal;
+}
+
+@font-face {
+	font-family: 'OstrichSansBold';
+	src: url('../_fonts/ostrich-bold-webfont.eot');
+	src: url('../_fonts/ostrich-bold-webfont.eot?#iefix') format('embedded-opentype'), url('../_fonts/ostrich-bold-webfont.woff') format('woff'), url('../_fonts/ostrich-bold-webfont.ttf') format('truetype'), url('../_fonts/ostrich-bold-webfont.svg#OstrichSansBold') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+
+
+
+
+/* THIS IS THE SEARCH ICON FOR THE SEARCH BOX */
+/* Search icon by IcoMoon, made with http://icomoon.io/app/ */
+@font-face {
+	font-family: 'icomoon';
+	src:url('../SearchButton/fonts/icomoon/icomoon.eot');
+	src:url('../SearchButton/fonts/icomoon/icomoon.eot?#iefix') format('embedded-opentype'),
+		url('../SearchButton/fonts/icomoon/icomoon.woff') format('woff'),
+		url('../SearchButton/fonts/icomoon/icomoon.ttf') format('truetype'),
+		url('../SearchButton/fonts/icomoon/icomoon.svg#icomoon') format('svg');
+	font-weight: normal;
+	font-style: normal;
+}
+
+/******************** GLOBAL STYLES *********************/
+/********************************************************/
+/*limited reset*/
+html, body, div, section, article, aside, header, hgroup, footer, nav, h1, h2, h3, h4, h5, h6, p, blockquote, address, time, span, em, strong, img, ol, ul, li, figure, canvas, video, th, td, tr {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	vertical-align: baseline;
+	//font: inherit;
+}
+
+/*html5 display rule*/
+address, article, aside, canvas, details, figcaption, figure, footer, header, hgroup, nav, menu, section, summary {
+	display: block;
+}
+/*micro-clearfix by Nicolas Gallagher http://nicolasgallagher.com/micro-clearfix-hack/*/
+/* For modern browsers */
+.cf:before, .cf:after {
+	content:"";
+	display:table;
+}
+
+.clear {
+	clear: both;
+}
+
+
+html{
+	//background: rgb(216, 213, 188);
+	//background: #e9dcdc;
+	background: #eee;
+}
+body{
+	position: relative;
+	font: 100% 'Cantarell', Arial, Helvetica, sans-serif;
+	line-height: 1.5em;
+	background: none;
+	color: rgb(76, 67, 65);
+	font-weight: normal;
+	font-style: normal;
+}
+nav ul{
+	list-style: none;
+}
+a {
+	text-decoration: none;
+	color: #667F6A;
+	//border-bottom: 1px dotted #667F6A;
+}
+
+a:hover {
+	color: #7B798F;
+	//border-bottom: 1px solid #7B798F;
+}
+
+a:focus {
+    outline: none;
+}
+
+
+
+header{
+	width: 100%;
+	padding-top: 1px;
+	overflow: hidden;
+	margin-bottom: 1.5em;
+	}
+header h1{
+	color: rgb(76, 67, 65);
+/*	text-transform: uppercase;
+*/	}
+#search_box li {
+	float: left;
+}
+
+header .sb-search-submit_main{
+	display: none;
+	}
+/*nav styles*/
+#mainNav {
+	margin-bottom: .5em;
+	width: 100%;
+}
+#mainNav li {
+	float: left;
+}
+#mainNav a, #mainNav h3 {
+	display: block;
+	color: rgb(76, 67, 65);
+	border: none;
+}
+#mainNav a:hover {
+	color: rgb(123, 121, 143);
+}
+#mainNav a.current {
+	color: rgb(123, 121, 143);
+	cursor: default;
+}
+/********************************************************/
+/********************************************************/
+
+
+
+
+
+/* &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+/* &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+.randomInfo_vert, .randomInfo_horiz{
+	position: relative;
+	}
+.randomInfo_vert nav.info_box, .randomInfo_horiz nav.info_box{
+	display: block;
+	background-color: #fff;
+	width: auto;
+	padding: 10px;
+	}
+.randomInfo_vert nav.info_box ul, .randomInfo_horiz nav.info_box ul{
+	overflow: hidden;
+	}
+.randomInfo_vert div.randomInfo_desc, .randomInfo_horiz div.randomInfo_desc{
+	position: absolute;
+	display: none;
+	background: #fff;
+	}
+/* ASIDE VERTICAL STYLES */
+.randomInfo_vert{
+	float: left;
+	background: orange;
+	width: 25%;
+	padding: .7%;
+	}
+.randomInfo_vert h3{
+	background: #999;
+	color: #fff;
+	margin-bottom: 20px;
+	padding: 15px;
+	}
+.randomInfo_vert nav.info_box{
+	margin-bottom: 15px;
+	}
+.randomInfo_vert nav.info_box li{
+	padding: 5px;
+}
+.randomInfo_vert div.randomInfo_desc{
+	top: 80px;
+	left: -160px;
+	background-color: #fff;
+	background-repeat: no-repeat;
+	width: 150px;
+	border: 1px solid #ccc;
+	box-shadow: 2px/* horizontal */ 3px/* vertical */ 3px/* blur */ rgba(0, 0, 0, 0.3);
+	z-index: 5;
+	}
+.randomInfo_vert div.randomInfo_desc span{
+	//display: block;
+	}
+/* &&&&&&&&&&&&&&&&&&&&&&&&&&& */
+
+/* ASIDE HORIZONTAL STYLES */
+.randomInfo_horiz{
+	float: left;
+	width: 100%;
+	margin-bottom: 30px;
+	}
+.randomInfo_horiz h3{
+	background: #999;
+	color: #fff;
+	padding: 15px;
+	text-align: center;
+	}
+.randomInfo_horiz nav.info_box{
+	float: left;
+	//width: 30.8%;
+	width: 332px;
+	//height: 150px;
+	//background-size: 100% 250px;
+	padding: 10px;
+	}
+.randomInfo_horiz:hover > div.randomInfo_desc{
+	/* Javascript handles this because some descriptions are empty at first display */
+	/* & Javascript handles that better */
+	//display: block;
+	}
+.randomInfo_horiz nav.info_box a{
+	background: rgba(255, 255, 255, .8);
+	color: blue;
+	}
+.randomInfo_horiz nav.info_box span{
+	background: rgba(255, 255, 255, .5);
+	color: #000;
+	}
+.randomInfo_horiz nav.info_box span, .randomInfo_horiz nav.info_box a{
+	display: block;
+	font-size: 1.1em;
+	//width: 80%;
+	padding: 5px;
+	}
+.randomInfo_horiz nav.info_box:nth-child(3){
+	margin: 0 1% 0;
+	}
+.randomInfo_horiz div.randomInfo_desc{
+	top: 60px;
+	left: 0;
+	width: 100px;
+	padding: 10px;
+	border: 1px solid #ccc;
+	}
+.randomInfo_horiz div.randomInfo_desc span{
+	display: none;
+	}
+/* &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+/* &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&& */
+/* Both Tablet & Mobile Sreens are displaying none & Javascript is responsible for that.
+They are placed in the javascript screen size controller in footer.php */
+
+
+
+
+
+
+/************ SKIP TO TOP ************/
+.scrollToTop{
+	position: fixed;
+	background: #fff;
+	right: 2%;
+	bottom: 10%;
+	height: 18px;
+	display: none;
+	cursor: pointer;
+	text-align: center;
+	padding: 10px;
+	font: .8em Bitter, Georgia, Times, 'Times New Roman', serif;
+	border: 1px solid #999;
+	border-radius: 50%;
+	}
+/**************************************/
+
+
+
+/**************************************/
+div.message_box{
+	position: absolute;
+	display: none;
+	//height: 50px;
+	top: 0;
+	left: 0;
+	width: 100%;
+	background-color: rgba(173, 169, 130, .8);
+	z-index: 999;
+}
+div.message_box div.login_success,
+div.message_box div.login_failed,
+div.message_box div.comment_posted,
+div.message_box div.reply_success,
+div.message_box div.reply_failed,
+div.message_box div.signup_success{
+	background: rgba(0, 0, 0, .3);
+	color: #fff;
+	width: 70%;
+	text-align: center;
+	margin: 10px auto;
+	padding: 10px;
+	text-align: center;
+}
+div.message_box div a{
+	color: orange;
+    transition: color .5s ease-out;
+    -o-transition: color .5s ease-out;
+    -moz-transition: color .5s ease-out;
+    -webkit-transition: color .5s ease-out;
+	}
+div.message_box div a:hover{
+	color: rgb(173, 169, 130);
+    transition: color .5s ease-out;
+    -o-transition: color .5s ease-out;
+    -moz-transition: color .5s ease-out;
+    -webkit-transition: color .5s ease-out;
+	}
+div.play_messageBox{
+	display: block;
+	}
+div.show_timer{
+	//position: absolute;
+	//left: 0;
+	//top: 0;
+	background: #fff;
+	border: 1px solid red;
+	padding: 10px;
+	}
+/**************************************/
+
+
+.likes_icon{
+	//background: yellow;
+	//background-image: url(../_images/like.png);
+	background-repeat: no-repeat;
+	background-position: 2px 6px;
+	}
+
+
+.error{
+	background: url(../_images/incorrect.png) no-repeat;
+	color: red;
+	}
+.incorrect{
+	background: url(../_images/invalid.png) no-repeat 0 3px;
+	color: red;
+	//width: 200px;
+	width: 70%;
+	display: block;
+	margin: 0 auto;
+	padding-left: 25px;
+	}
+.send_mail{
+	background-image: url(../_images/mail_icon.png);
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	padding-left: 30px;
+	}
+/*For viewing more of an information e.g click here to read more..*/
+.view_more{
+	background-image: url(../_images/Search_icon.png);
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	padding-left: 30px;
+	}
+/*For pagination, showing less or more of a displayed list e.g prev/next*/
+.lessORmore_selected{
+	font: 1.5em bold;
+	color: #000;
+	}
+.delete{
+	background: url(../_images/delete_icon.png) no-repeat 0 0;
+	//background-size: 30px;
+	padding-left: 30px;
+	}
+	
+.required_fields{
+	display: block;
+    font: .8em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	padding: 10px;
+	background-color: rgba(207, 74, 15, .3);
+	border: solid 1px #cf4a0f;
+	}
+.user_already_exist{
+	display: block;
+    font: .8em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	padding: 10px;
+	background-color: rgba(169, 255, 99, .5);
+	border: solid 1px #a9ff63;
+	}

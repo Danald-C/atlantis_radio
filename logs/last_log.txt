@@ -1,0 +1,36 @@
+On 2018-04-18 01:41:20 | Logs were Cleared: by lexus
+On 2018-04-18 16:20:53 | Login: danald logged in.
+On 2018-04-18 17:34:37 | Change: danald made some changes to a menu.
+On 2018-04-18 17:50:45 | Change: danald made some changes to a submenu.
+On 2018-04-18 17:50:49 | Change: danald made some changes to a submenu.
+On 2018-04-19 05:02:45 | Change: danald made some changes to a submenu.
+On 2018-04-19 18:09:18 | Login: lexus logged in.
+On 2018-04-20 01:57:01 | Change: lexus made some changes to a page.
+On 2018-04-20 09:56:15 | Login: danald logged in.
+On 2018-04-20 09:57:44 | Change: danald made some changes to a menu.
+On 2018-04-20 20:05:17 | Login: danald logged in.
+On 2018-04-20 20:20:23 | Login: danald logged in.
+On 2018-04-20 20:20:43 | Change: danald made some changes to a page.
+On 2018-04-20 21:36:25 | Change: danald made some changes to a page.
+On 2018-04-20 22:59:10 | Change: danald made some changes to a page.
+On 2018-04-20 23:01:57 | Change: danald made some changes to a page.
+On 2018-04-20 23:03:39 | Change: danald made some changes to a page.
+On 2018-04-21 04:30:28 | Login: lexus logged in.
+On 2018-04-21 04:34:28 | Unlink: lexus cancelled a link to a subpage.
+On 2018-04-21 05:01:54 | Unlink: lexus cancelled a link to a subpage.
+On 2018-04-21 05:02:18 | Change: lexus made some changes to a page.
+On 2018-04-21 16:13:06 | Login: lexus logged in.
+On 2018-04-21 18:03:58 | Change: lexus made some changes to a page.
+On 2018-04-21 18:06:37 | Change: lexus made some changes to a page.
+On 2018-04-22 21:25:25 | Login: danald logged in.
+On 2018-04-23 06:38:23 | Login: danald logged in.
+On 2018-07-10 02:57:43 | Login: danald logged in.
+On 2018-08-28 20:54:31 | Login: aldave logged in.
+On 2018-08-29 00:47:29 | Login: danald logged in.
+On 2018-08-29 00:48:01 | Change: danald made some changes to a menu.
+On 2018-08-29 00:49:44 | Change: danald made some changes to a page.
+On 2018-11-02 00:32:26 | Login: danald logged in.
+On 2018-11-02 00:32:41 | Change: danald made some changes to a menu.
+On 2018-11-02 00:33:15 | Slider changed: danald made some changes to a slider.
+On 2019-01-11 09:05:43 | Login: lexus logged in.
+On 2019-06-18 20:00:30 | Login: danald logged in.

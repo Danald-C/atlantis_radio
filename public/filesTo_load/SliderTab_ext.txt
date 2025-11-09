@@ -1,0 +1,59 @@
+<div class="slider_panel">
+        <img src="images/slides/banner_ImagesTablet_1.jpg" class="slider_panel_photo" />
+        <div class="slider_panel_caption">
+            <!--<img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />-->
+            <h2>THIS IS CAPTION ONE(1)</h2>
+            <p>80,90's & Today Lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_ImagesTablet_2.jpg" class="slider_panel_photo" />
+        <div class="slider_panel_caption">
+            <!--<img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />-->
+            <h2>THIS IS CAPTION TWO(2)</h2>
+            <p>Atlantis Radio 20 years of great music Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_ImagesTablet_3.jpg" class="slider_panel_photo" />
+        <div class="slider_panel_caption">
+            <!--<img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />-->
+            <h2>THIS IS CAPTION THREE(3)</h2>
+            <p>Your Adult Alternative STATION Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_ImagesTablet_4.jpg" class="slider_panel_photo" />
+        <div class="slider_panel_caption">
+            <!--<img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />-->
+            <h2>THIS IS CAPTION FOUR(4)</h2>
+            <p>24 : 00 HOURS Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_ImagesTablet_5.jpg" class="slider_panel_photo" />
+        <div class="slider_panel_caption">
+            <!--<img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />-->
+            <h2>THIS IS CAPTION FIVE(5)</h2>
+            <p>The Station With FLAVOR Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_ImagesTablet_6.jpg" class="slider_panel_photo" />
+        <div class="slider_panel_caption">
+            <!--<img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />-->
+            <h2>THIS IS CAPTION SIX(6)</h2>
+            <p>MUSIC WITH CLASS At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>

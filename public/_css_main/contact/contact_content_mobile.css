@@ -1,0 +1,86 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* mobile styles */
+@media only screen and (max-width: 480px){
+	
+/*CONTENT SECTION*/
+.contact_content{
+	background: #fff;
+	//width: 1090px;
+	//width: 95.8%;
+	font: 1.2em Georgia, 'Times New Roman', Times, serif;
+	margin: 30px 0 30px 0;
+	padding: 2%;
+	border:1px solid #ccc;
+	overflow: auto;
+	/*background: yellow;*/
+	}
+
+.contact_content section div#address{
+	background: url(../../_images/Wavebreakmedia-Ltd.jpg) no-repeat #ccc;
+	background-position: -180px -140px;
+	//background-size: 100%;
+	padding: 10px;
+	}
+.contact_content section div#address h2{
+	font-size: 1em;
+	background: rgba(0, 0, 0, .4);
+	color: #fff;
+	//width: 400px;
+	margin-bottom: 15px;
+	padding: 5px;
+	border-bottom: solid #fff 2px;
+	}
+.contact_content section div#address p{
+	background: rgba(255, 255, 255, .8);
+	width: 200px;
+	padding: 10px;
+	line-height: 30px;
+	border:1px solid #fff;
+	}
+.contact_content section form{
+	font: 1em Bitter, "Helvetica", Georgia, Times, Times New Roman, serif;
+	//width: 60%;
+	margin: 20px 0;
+	padding: 20px;
+	}
+.contact_content section input[type=text], .contact_content section input[type=email]{
+	width: 90%;
+	padding: .5em 1em;
+	margin: 10px;
+	color:#000;
+	background:#ffffff;
+	border:1px solid #ccc;
+	}
+.contact_content section form textarea{
+	width: 90%;
+	padding: .5em 1em;
+	margin: 10px;
+	color:#000;
+	background:#ffffff;
+	border:1px solid #ccc;
+	border-radius: 7px;
+    outline:0;
+	}
+.contact_content section input[type=submit]{
+	margin: 3px 10px;
+	padding: 10px 15px;
+	width: 90%;
+	background: #999;
+	color: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+	cursor: pointer;
+    outline:0;
+	}
+.contact_content section input[type=submit]:hover{
+	border: 1px solid #666;
+	background: #666;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+
+}

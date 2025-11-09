@@ -1,0 +1,622 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* mobile styles */
+@media only screen and (max-width: 480px){
+
+/* NAVIGATION */
+#mainNav {
+	width: auto;
+	margin-bottom: 1em;
+	padding: 0 2%;
+    font: 1em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	background: #999;
+	height: 100%;
+}
+#mainNav  ul.top_Menu{
+	display: none;
+	}
+#mainNav section{
+	/*background:yellow;*/
+	overflow: auto;
+	}
+#mainNav section h2{
+	width: auto;
+	background: #fff;
+    color: #915a0b;
+	padding: 10px;
+	margin: 10px 0;
+	font-weight: normal;
+	cursor: pointer;
+	font-size: 2em;
+	}
+#mainNav div{
+	/*background:green;*/
+	overflow: auto;
+	}
+#mainNav div a, #mainNav div h3{
+	float: left;
+	display: inline-block;
+	width: 47.5%;
+	padding: 10px 0;
+	/*background:red;*/
+	text-align: center;
+	}
+#mainNav div a + a{ /*apply this to only menu rows without submenu*/
+	margin-bottom: 10px;
+	}
+#mainNav div .menu_right{
+	margin-left: 5%;
+	}
+#mainNav div a, #mainNav div h3{
+	color: #fff;
+    font: 1em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	}
+#mainNav div a:hover {
+	background: #ccc;
+    color: #915a0b;
+    text-decoration: none;
+	}
+#mainNav div a.current, #mainNav div a.current:active{
+	background: #ccc;
+    color: #915a0b;
+	}
+#mainNav div h3{
+	font-weight: normal;
+	background: #666;
+	color: #fff;
+	cursor: pointer;
+	}
+#mainNav ul.submenu{
+	background: #666;
+	overflow: auto;
+	padding: 10px 20px;
+	margin-bottom: 10px;
+/*	width: 247px;
+*/	}
+#mainNav ul.submenu li{
+	display: inline-block;
+	line-height: 35px;
+	width: 45%;
+	margin-right: 10px;
+	text-align: center;
+	}
+#mainNav ul.submenu li a{
+	color: #fff;
+	}
+#mainNav ul.submenu li a:hover{
+	color: rgba(255,255,255, .7);
+    text-decoration: none;
+	}
+#mainNav ul.submenu a:hover{
+	}
+/*
+ THIS UL HAS TWO CLASSES. IT TOGGLES THEM USING ONE AT A TIME 
+#mainNav ul.submenu.expand {
+	max-height: 20em;
+	}
+#mainNav ul.submenu li{
+	position:relative;
+	width:50%;
+	background:pink;
+	float: none;
+	margin: 0;
+	border-right: none;
+	border-bottom:solid 0.1em rgba(191, 191, 191, .5);
+	}
+#mainNav ul.submenu li a {
+	padding: .2em 1em;
+	white-space: nowrap;
+	color: white;
+	text-align: left;
+	font-size: 1em;
+	padding-left: 3em;
+	background: rgb(100, 98, 102);
+	}
+.topMenu {
+	max-height: 0;
+	visibility: hidden;
+	}
+.topMenu.expand {
+	max-height: 900em;
+	visibility: visible;
+	}
+#mainNav a, #mainNav h3 {
+	font-size: 1.2em;
+	text-align: left;
+	margin-bottom: 1px;
+	padding-left: 1em;
+	cursor: pointer;
+	text-transform:uppercase;
+	white-space: nowrap;
+	color:#fff;
+	margin:0;
+	}
+#mainNav span.indicator {
+	position: absolute;
+	right: 1em;
+	}
+#mainNav .menuToggle {
+	display: block;
+	background: rgb(76, 67, 65);
+	width: 8em;
+	margin-bottom: .2em;
+	position: relative;
+	}
+.menuToggle a {
+	text-align: center;
+	padding: 0;
+	}*/
+	
+	
+#scrollNav{
+	display: none;
+	}
+	
+}
+
+
+
+
+/* tablet styles */
+@media only screen and (min-width: 481px) and (max-width: 768px){
+
+/* NAVIGATION */
+#mainNav {
+	padding: 0;
+	margin: 0;
+	background: #4b4d53;
+	}
+#mainNav section{
+	display: none;
+	}
+#mainNav ul{
+	//width: 95%;
+	margin-left: 5%;
+	//height: 50px;
+	}
+#mainNav li {
+	position: relative;
+	float: left;
+	display: inline-block;
+	margin: 0;
+	//border-right: 1px solid #fff;
+	}
+#mainNav li:last-child{
+/* #mainNav li:nth-child(5){ */
+	border-right: none;
+	}
+#mainNav li h3{
+	cursor: pointer;
+	font-weight: normal;
+	}
+/*dropdown menu styles*/
+#mainNav ul.submenu{
+	position: absolute;
+	background: rgba(75, 77, 83, .7);
+	width: auto;
+	height: auto;
+	max-height: 0;
+	margin-left: 0;
+	border: 1px solid orange;
+	border-top: none;
+	border-bottom: none;
+	
+	-webkit-transition: max-height 0.4s ease-out;
+	-moz-transition: max-height 0.4s ease-out;
+	-o-transition: max-height 0.4s ease-out;
+	transition: max-height 0.4s ease-out;
+	
+	overflow: hidden;
+	z-index: 1000;
+	}
+#mainNav li:hover ul.submenu {
+	max-height: 20em;
+	border: 1px solid orange;
+	border-top: none;
+	}
+#mainNav ul.submenu li{
+	position: relative;
+	float: none;
+	width: 200px;
+	margin: 0;
+	/* Inheriting border-right prop from parent, clear that */
+	border-right: none;
+	border-bottom: solid 0.1em rgba(191, 191, 191, .8);
+	}
+#mainNav ul.submenu li a:last-child{
+	border-bottom: none;
+	}
+#mainNav ul.submenu li a{
+	background: none;
+	color: #fff;
+	text-align: left;
+	}
+/* Apply this to the parent menu */
+#mainNav ul li a, #mainNav ul li h3{
+	display: block;
+	font-size: 1em;
+	color: #fff;
+	margin: 0;
+	//padding: 0 .6em;
+	padding: 0 2em;
+	line-height: 50px;
+	text-align: center;
+	text-decoration: none;
+	text-shadow: 3px 5px 2px rgba(0, 0, 0, .5);
+	white-space: nowrap;
+	/* This transition's background color is inherited from its parent container */
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+#mainNav ul li a:hover, #mainNav ul li h3:hover {
+    background-color: #915a0b;
+	color: #fff;
+    text-decoration: none;
+	}
+/* Apply this to the sub-menu */
+#mainNav ul.submenu a:hover{
+	//background: rgba(145,90,11, .3);
+	}
+/* THIS FREEZES THE HOVER COLOR DOWN TO THE SUB- MENU */
+#mainNav ul li:hover > h3{
+    background-color: #915a0b;
+	color: #fff;
+	}
+	
+	
+
+/* NAVIGATION FOR SCROLL */
+#scrollNav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	display: none;
+	background: #4b4d53;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	z-index: 9999;
+	}
+#scrollNav section{
+	display: none;
+	}
+#scrollNav ul{
+	display: block;
+	//width: 90%;
+	//height: 50px;
+	margin: 0 auto;
+	}
+#scrollNav li {
+	position: relative;
+	float: left;
+	display: inline-block;
+	margin: 0;
+	//border-right: 1px solid #fff;
+	}
+#scrollNav li:last-child{
+	//border-right: none;
+	}
+#scrollNav li h3{
+	cursor: pointer;
+	font-weight: normal;
+	}
+/* dropdown menu styles */
+#scrollNav ul.submenu{
+	position: absolute;
+	background: rgba(75, 77, 83, .7);
+	border: 1px solid orange;
+	width: auto;
+	//width: 220px;
+	height: auto;
+	margin-left: 0;
+	max-height: 0;
+	border-top: none;
+	border-bottom: none;
+	
+	-webkit-transition: max-height 0.4s ease-out;
+	-moz-transition: max-height 0.4s ease-out;
+	-o-transition: max-height 0.4s ease-out;
+	transition: max-height 0.4s ease-out;
+	
+	overflow: hidden;
+	z-index: 1000;
+	}
+#scrollNav li:hover ul.submenu {
+	max-height: 20em;
+	border: 1px solid orange;
+	border-top: none;
+	}
+#scrollNav ul.submenu li{
+	position: relative;
+	width: 200px;
+	//width: 100%;
+	margin: 0;
+	border-right: none;
+	border-bottom: solid 0.1em rgba(191, 191, 191, .8);
+	}
+#scrollNav ul.submenu li a{
+	background: none;
+	text-align: left;
+	}
+#scrollNav ul.submenu li a:last-child{
+	border-bottom: none;
+	}
+/* Apply this to the parent menu */
+#scrollNav ul li a, #scrollNav ul li h3{
+	display: block;
+	font-size: 1em;
+	color: #fff;
+	margin: 0;
+	padding: 0 2em;
+	line-height: 50px;
+	//text-align: center;
+	text-decoration: none;
+	text-shadow: 3px 5px 2px rgba(0, 0, 0, .5);
+	white-space: nowrap;
+	/* This transition's background color is inherited from its parent container */
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+#scrollNav ul li a:hover, #scrollNav ul li h3:hover {
+    background-color: #915a0b;
+	color: #fff;
+    text-decoration: none;
+	}
+/* Apply this to the sub-menu */
+#scrollNav ul.submenu a:hover{
+	//background:rgba(145,90,11, .3);
+	}
+/*THIS FREEZES THE HOVER COLOR DOWN TO THE SUB- MENU*/
+#scrollNav ul li:hover > h3{
+    background-color: #915a0b;
+	color:#fff;
+	}
+
+}
+
+
+
+
+/* desktop */
+@media only screen and (min-width: 769px){
+
+/* NAVIGATION */
+#mainNav {
+	padding: 0;
+	margin: 0;
+	background: #4b4d53;
+	}
+#mainNav section{
+	display: none;
+	}
+#mainNav ul{
+	display: block;
+	//width: 85%;
+	margin-left: 5%;
+	//height: 50px;
+	}
+#mainNav li {
+	position: relative;
+	float: left;
+	display: inline-block;
+	margin: 0;
+	//border-right: 1px solid #fff;
+	}
+#mainNav li:last-child{
+	//border-right: none;
+	}
+#mainNav li h3{
+	cursor: pointer;
+	font-weight: normal;
+	}
+/* dropdown menu styles */
+#mainNav ul.submenu{
+	position: absolute;
+	background: rgba(75, 77, 83, .7);
+	width: auto;
+	height: auto;
+	max-height: 0;
+	margin-left: 0;
+	border: 1px solid orange;
+	border-top: none;
+	border-bottom: none;
+	
+	-webkit-transition: max-height 0.4s ease-out;
+	-moz-transition: max-height 0.4s ease-out;
+	-o-transition: max-height 0.4s ease-out;
+	transition: max-height 0.4s ease-out;
+	
+	overflow: hidden;
+	z-index: 1000;
+	}
+#mainNav li:hover ul.submenu {
+	max-height: 20em;
+	border: 1px solid orange;
+	border-top: none;
+	}
+#mainNav ul.submenu li{
+	position: relative;
+	float: none;
+	width: 250px;
+	margin: 0;
+	/* Inheriting border-right prop from parent, clear that */
+	border-right: none;
+	border-bottom: solid 0.1em rgba(191, 191, 191, .8);
+	}
+#mainNav ul.submenu li:last-child{
+	border-bottom: none;
+	}
+#mainNav ul.submenu li a{
+	background: none;
+	color: #fff;
+	text-align: left;
+	}
+/* Apply this to the parent menu */
+#mainNav ul li a, #mainNav ul li h3{
+	display: block;
+	font-size: 1.1em;
+	color: #fff;
+	margin: 0;
+	padding: 0 2em;
+	line-height: 50px;
+	text-align: center;
+	text-decoration: none;
+	text-shadow: 3px 5px 2px rgba(0, 0, 0, .5);
+	white-space: nowrap;
+	/* This transition's background color is inherited from its parent container */
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+#mainNav ul li a:hover, #mainNav ul li h3:hover {
+    background-color: #915a0b;
+	color: #fff;
+    text-decoration: none;
+}
+/* Apply this to the sub-menu */
+#mainNav ul.submenu a:hover{
+	//background: rgba(145,90,11, .3);
+	}
+/* These have been given to javascript to handle 'main.js' */
+/* #mainNav ul li a.current, #mainNav ul li a.current:active, #mainNav ul li h3.current{
+    background-color: #915a0b;
+	color: #fff;
+	} */
+/* .current{
+    background-color: #915a0b;
+    //background-color: green;
+	color: #fff;
+	} */
+/* THIS ONE IS FOR HOVER CURRENT */
+/* #mainNav ul li a.current:hover, #mainNav ul li h3.current:hover{
+    background-color: #915a0b;
+    text-decoration: none;
+	cursor: default;
+	} */
+/* .current:hover{
+    background-color: #915a0b;
+    text-decoration: none;
+	cursor: default;
+	} */
+/* THIS FREEZES THE HOVER COLOR DOWN TO THE SUB- MENU */
+#mainNav ul li:hover > h3{
+    background-color: #915a0b;
+	color: #fff;
+	}
+	
+	
+
+/* NAVIGATION FOR SCROLL */
+#scrollNav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	display: none;
+	background: #4b4d53;
+	width: 100%;
+	margin: 0;
+	padding: 0;
+	z-index: 9999;
+	}
+#scrollNav section{
+	display: none;
+	}
+#scrollNav ul{
+	display: block;
+	//width: 90%;
+	//height: 50px;
+	margin: 0 auto;
+	}
+#scrollNav li {
+	position: relative;
+	float: left;
+	display: inline-block;
+	margin: 0;
+	//border-right: 1px solid #fff;
+	}
+#scrollNav li h3{
+	cursor: pointer;
+	font-weight: normal;
+	}
+/* dropdown menu styles */
+#scrollNav ul.submenu{
+	position: absolute;
+	background: rgba(75, 77, 83, .7);
+	border: 1px solid orange;
+	width: auto;
+	//width: 220px;
+	height: auto;
+	margin-left: 0;
+	max-height: 0;
+	border-top: none;
+	border-bottom: none;
+	
+	-webkit-transition: max-height 0.4s ease-out;
+	-moz-transition: max-height 0.4s ease-out;
+	-o-transition: max-height 0.4s ease-out;
+	transition: max-height 0.4s ease-out;
+	
+	overflow: hidden;
+	z-index: 1000;
+	}
+#scrollNav li:hover ul.submenu {
+	max-height: 20em;
+	border: 1px solid orange;
+	border-top: none;
+	}
+#scrollNav ul.submenu li{
+	position: relative;
+	width: 200px;
+	//width: 100%;
+	margin: 0;
+	border-right: none;
+	border-bottom: solid 0.1em rgba(191, 191, 191, .8);
+	}
+#scrollNav ul.submenu li a{
+	background: none;
+	text-align: left;
+	}
+#scrollNav ul.submenu li a:last-child{
+	border-bottom: none;
+	}
+/* Apply this to the parent menu */
+#scrollNav ul li a, #scrollNav ul li h3{
+	display: block;
+	font-size: 1em;
+	color: #fff;
+	margin: 0;
+	padding: 0 2em;
+	line-height: 50px;
+	//text-align: center;
+	text-decoration: none;
+	text-shadow: 3px 5px 2px rgba(0, 0, 0, .5);
+	white-space: nowrap;
+	/* This transition's background color is inherited from its parent container */
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+#scrollNav ul li a:hover, #scrollNav ul li h3:hover {
+    background-color: #915a0b;
+	color: #fff;
+    text-decoration: none;
+	}
+/* Apply this to the sub-menu */
+#scrollNav ul.submenu a:hover{
+	//background:rgba(145,90,11, .3);
+	}
+/*THIS FREEZES THE HOVER COLOR DOWN TO THE SUB- MENU*/
+#scrollNav ul li:hover > h3{
+    background-color: #915a0b;
+	color:#fff;
+	}
+
+}

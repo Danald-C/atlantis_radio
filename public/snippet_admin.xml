@@ -1,0 +1,79 @@
+$output .= ((@$link_to_pages->subpage_id == $selected_results['id'] && $menu_set['id'] == @$link_to_pages->menu_id) && $submenu_set['id'] == @$link_to_pages->$which_sub ? " class=\"available\" selected"/* replace or add "" */ : false);
+
+$output .= (@$link_to_pages->subpage_id == $selected_results['id'] && !is_null(@$link_to_pages->$which_linkName) ? $link_to_pages->$which_linkName : false);
+
+
+if(pages_linkConts_toSubconts::findOne_by_twoIDs($selected_results['id'], $field_1_name="subpage_id", $menu_set['id'], $field_2_name="menu_id")){
+	$link_to_pages = pages_linkConts_toSubconts::findOne_by_twoIDs($selected_results['id'], $field_1_name="subpage_id", $menu_set['id'], $field_2_name="menu_id");
+}
+
+
+#main_content article.right_pane div.content form{
+	margin:0 auto;
+	padding: 10px 20px;
+	}
+#main_content article.right_pane div.content table{
+	padding: 0 25px;
+	}
+#main_content article.right_pane div.content form td, #main_content article.right_pane div.content form th{
+	width: 300px;
+	//padding: 10px;
+	}
+	
+	
+	
+	
+	
+$message = "<table class=\"zebra\" style=\"background: #dfdfdf;\">";
+		$message .= "<tr>";
+		$message .= "<th class=\"small\">Slider image</th>";
+		$message .= "<th class=\"small\">Caption title</th>";
+		$message .= "<th class=\"small\">Caption body</th>";
+		$message .= "<th class=\"small\">Caption image</th>";
+		$message .= "<th class=\"small\">Show?</th>";
+		$message .= "<th class=\"small\">&nbsp;</th>";
+		$message .= "<th class=\"small\">&nbsp;</th>";
+		$message .= "</tr>";
+		while( $get_all_sliders = $database->get_selectedResults($slider_display) ){
+			$message .= "<tr>";
+			
+			/* Slider image */
+			$message .= "<td class=\"small\">";
+			if(!empty($get_all_sliders['slider_image'])){
+				// $message .= "<img src=\"../";
+				// $message .= $path->image_path_1($get_all_sliders['slider_image']);
+				// $message .= "\" />";
+			}else{
+				$message .= "&nbsp;";
+			}
+			$message .= "</td>";
+			
+			/* Caption title */
+			$message .= "<td class=\"small\">";
+			$message .= substr($get_all_sliders['caption_title'], 0, 10).".....";
+			$message .= "</td>";
+			
+			/* Caption body */
+			$message .= "<td class=\"small\">";
+			$message .= substr($get_all_sliders['caption_body'], 0, 30).".....";
+			$message .= "</td>";
+			
+			/* Caption image */
+			$message .= "<td class=\"small\">";
+			$message .= "<img src=\"../";
+			$message .= $path->image_path_1($get_all_sliders['caption_image']);
+			$message .= "\" width=\"20\" />";
+			$message .= "</td>";
+			
+			/* Show? */
+			$message .= "<td class=\"small\">";
+			$message .= ($get_all_sliders['visible'] == 1) ? "Yes" : "No";
+			$message .= "</td>";
+			
+			/* Change */
+			$message .= "<td><a href=\"".$_SERVER['PHP_SELF']."?slider={$get_all_sliders['id']}&action=slider\">Change</a></td>";
+			
+			/* Delete */
+			$message .= "<td><a href=\"".$_SERVER['PHP_SELF']."?delete_slider&slider={$get_all_sliders['id']}&action=slider\" alt=\"{$confirm}\" class=\"confirm\">Delete</a></td></tr>";
+		}
+		$message .= "</table>";

@@ -1,0 +1,241 @@
+@charset "utf-8";
+/* CSS Document */
+
+
+/* mobile styles */
+@media only screen and (max-width: 480px){
+
+#scrollNav{
+	display: none;
+	}
+	
+/* SLIDER */
+#Banner{
+	display: none;
+	}
+
+.slider_panels{
+	display: none;
+	}
+	
+}
+
+
+
+
+/* tablet styles */
+@media only screen and (min-width: 481px) and (max-width: 768px){
+
+/* SLIDER */
+#Banner{
+	position: relative;
+	//width: auto;
+	height:300px;
+	margin:0 0 30px 0;
+	//background: #fff;
+	//border-bottom: 2px red solid;
+	overflow: hidden;
+	}
+
+div.slider_panel{
+	display: none;
+	}
+
+
+article .slider_container {
+	position: absolute;
+	top: 0;
+	left: 0;
+	//float: left;
+	height: 300px;
+	//overflow: auto;
+	}
+article .slider_container div.slider_photos{
+	//position: relative;
+	display: none;
+	}
+article .slider_container .slider_photo{
+	position: absolute;
+	//float: left;
+	}
+article .slider_container .prev_slide {
+    z-index: 1;
+	}
+article .slider_container .curr_slide {
+    z-index: 2;
+	//left: 100px;
+	}
+
+
+#Banner section#caption_container{
+	position: relative;
+	}
+#Banner section#caption_container .caption_content {
+	position: absolute;
+	left: 0;
+	//bottom: -115px;
+	bottom: -425px;
+	font-size: 1.2em;
+	background: rgba(153, 153, 153, .8);
+	color: #fff;
+	width: 100%;
+	height: 115px;
+	padding: 15px;
+	//overflow: auto;
+	z-index: 3;
+	}
+#Banner section#caption_container .caption_content h2{
+	margin: 10px;
+	}
+#Banner section#caption_container .caption_content div{
+	background-repeat: no-repeat;
+	}
+#Banner section#caption_container .caption_content p {
+	//display: block;
+	margin: 10px 0;
+	}
+	
+#Banner section#caption_container div.slider_thumbnails{
+	position: absolute;
+	left: 0;
+	top: 0;
+	//background: #4b4d53;
+	background: rgba(75, 77, 83, .5);
+	width: 100%;
+	//height: 50px;
+	padding: 5px;
+	z-index: 3;
+	}
+article section#caption_container div.slider_thumbnails a {
+	background-image: url(../_images/thumbnails_btn.png);
+	background-repeat: no-repeat;
+	background-position: 0px 0px;
+	display: inline-block;
+	height: 18px;
+	width: 18px;
+	margin-left: 5%;
+	cursor: pointer;
+	}
+article section#caption_container div.slider_thumbnails a:hover {
+	background-position: -25px 0px;
+	}
+/* Focus only on the selected a 'when there's a mouse click' */
+article section#caption_container div.slider_thumbnails a.selected {
+	background-position: -50px 0px;
+	cursor: default;
+	}
+article.autoplay div.slider_thumbnails a{
+	opacity: .4;
+	filter: alpha(opacity=40);
+	}
+/* Focus both on outer container and the selected a 'when there's no mouse click' */
+article.autoplay div.slider_thumbnails a.selected{
+	opacity: 1;
+	filter: alpha(opacity=100);
+	}
+
+}
+
+
+
+
+/* desktop */
+@media only screen and (min-width: 769px){
+
+/* SLIDER */
+#Banner{
+	height: 300px;
+	margin: 0 0 30px 0;
+	}
+
+div.slider_panel{
+	display: none;
+	}
+	
+article div.slider_container {
+	float: left;
+	width: 74.1%;
+	height: 299px;
+	}
+	
+article .slider_container div.slider_photos{
+	position: relative;
+	}
+article .slider_container .slider_photo{
+	position: absolute;
+	width: 100%;
+	height: 299px;
+	//background-size: 50px 50px;
+	//border: 1px solid red;
+	}
+	
+article .slider_container .prev_slide {
+    z-index: 1;
+	}
+article .slider_container .curr_slide {
+    z-index: 2;
+	}
+	
+	
+#Banner section#caption_container{
+	position: relative;
+	float: left;
+	background: #4b4d53;
+	color: #fff;
+	width: 24.1%;
+	height: 280px;
+	padding: .9%;
+	}
+#Banner section#caption_container .caption_content {
+	width: auto;
+	height: 249px;
+	margin: .9%;
+	}
+#Banner section#caption_container .caption_content h2{
+	margin-bottom: 10px;
+	}
+#Banner section#caption_container .caption_content div{
+	background-repeat: no-repeat;
+	/* For spreading of image */
+	//overflow: hidden;
+	//border: 1px solid red;
+	}
+#Banner section#caption_container .caption_content p{}
+
+#Banner section#caption_container div.slider_thumbnails{
+	position: absolute;
+	bottom: 10px;
+	background: #fff;
+	width: 90%;
+	height: 20px;
+	padding: 1.5%;
+	}
+article section#caption_container div.slider_thumbnails a {
+	background-image: url(../_images/thumbnails_btn.png);
+	background-repeat: no-repeat;
+	background-position: 0px 0px;
+	display: inline-block;
+	height: 18px;
+	width: 18px;
+	margin-left: 5%;
+	cursor: pointer;
+	}
+article section#caption_container div.slider_thumbnails a:hover {
+	background-position: -25px 0px;
+	}
+/* Focus only on the selected a 'when there's a mouse click'*/
+article section#caption_container div.slider_thumbnails a.selected {
+	background-position: -50px 0px;
+	cursor: default;
+	}
+article.autoplay div.slider_thumbnails a{
+	opacity: .4;
+	filter: alpha(opacity=40);
+	}
+/* Focus both on outer container and the selected a 'when there's no mouse click' */
+article.autoplay div.slider_thumbnails a.selected{
+	opacity: 1;
+	filter: alpha(opacity=100);
+	}
+	
+}

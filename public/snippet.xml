@@ -1,0 +1,178 @@
+
+		
+		public function attach_sliderImg($sliderImg){
+			// Perform error checking on the form parameters
+			if(!$sliderImg || empty($sliderImg) || !is_array($sliderImg)){
+				// error: nothing uploaded or wrong argument usage
+				$this->errors[] = "No slider image was uploaded.";
+				return false;
+			}elseif($sliderImg['error'] != 0){
+				// upload_errors[] is a declared array above
+				$this->errors[] = $this->upload_errors[$sliderImg['error']];
+				return false;
+			}else{
+				
+				$this->slider_temp_path	= $sliderImg['tmp_name'];
+				$this->slider_image	= basename($sliderImg['name']);
+				//$this->slider_type			= $sliderImg['type'];
+				//$this->slider_size			= $sliderImg['size'];
+				return true;
+			}
+		}
+		public function attach_sliderTabImg($sliderTabImg){
+			// Perform error checking on the form parameters
+			if(!$sliderTabImg || empty($sliderTabImg) || !is_array($sliderTabImg)){
+				// error: nothing uploaded or wrong argument usage
+				$this->errors[] = "No slider image was uploaded.";
+				return false;
+			}elseif($sliderTabImg['error'] != 0){
+				// upload_errors[] is a declared array above
+				$this->errors[] = $this->upload_errors[$sliderTabImg['error']];
+				return false;
+			}else{
+				$this->sliderTab_temp_path	= $sliderTabImg['tmp_name'];
+				$this->sliderTab_image	= basename($sliderTabImg['name']);
+				//$this->slider_type			= $sliderImg['type'];
+				//$this->slider_size			= $sliderImg['size'];
+				return true;
+			}
+		}
+		
+		public function attach_captionImg($captionImg){
+			if($captionImg || !empty($captionImg) || is_array($captionImg)){
+				$this->caption_temp_path	= $captionImg['tmp_name'];
+				$this->caption_image	= basename($captionImg['name']);
+				//$this->caption_type			= $captionImg['type'];
+				//$this->caption_size			= $captionImg['size'];
+				return true;
+			}
+		}
+		
+		
+		
+		
+		
+		
+		echo "<div class=\"slider_panel\">";
+				echo "<img src=\"";
+				for($i=0; $i<=$subdir; $i++){
+					if($i == 0){
+						$sub = "";
+					}else{
+						$sub = "../";
+					}
+				}
+				echo "{$sub}_images/slides/{$get_all_set['slider_image']}\" class=\"slider_panel_photo\" data-tip-type=\"text\" data-tip-source=\"{$sub}_images/slides/{$get_all_set['sliderTab_image']}\" />";
+				echo "<div class=\"slider_panel_caption\">";
+					echo "<h2>{$get_all_set['caption_title']}</h2>";
+					if(!empty($get_all_set['caption_image'])){
+						echo "<div style=\"float: left; width: 100px; height: 100px; margin: 10px;\"><img src=\"{$sub}_images/slides/{$get_all_set['caption_image']}\" /></div>";
+					}
+					echo $get_all_set['caption_body']."<br />";
+					echo "Click <a href=\"#\">here</a> to read more....";
+				echo "</div>";
+            echo "</div>";
+			
+			
+			
+			
+			
+			
+#footer section.sect_4 a{
+	float: left;
+	display: inline-block;
+	background: #999;
+	width: 45%;
+	height: 50px;
+	padding: 5px;
+	border: 2px solid #999;
+	text-decoration: none;
+	color: #fff;
+	border: none;
+	}
+#footer section.sect_4 a img{
+	float: left;
+	margin-right: 10px;
+	}
+#footer section.sect_4 a span{
+	width: 60%;
+	}
+	
+	
+	
+
+
+
+
+
+	background: url(../../images/Untitled-1.jpg) no-repeat 0 0 #fff;
+	background-size: 100% 100%;
+	width: 35%;
+	height: 280px;
+	margin-right: 1.5%;
+	padding: .9%;
+	box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.9);
+		
+		
+		
+
+
+<!--<div class="slider_panel">
+        <img src="images/slides/banner_Images_1.png" class="slider_panel_photo" data-tip-type="text" data-tip-source="images/slides/banner_ImagesTablet_1.jpg" />
+        <div class="slider_panel_caption">
+            <img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />
+            <h2>THIS IS CAPTION ONE(1)</h2>
+            <p>80,90's & Today Lorem ipsum dolor sit amet consectetur adipisicing elit sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_Images_2.png" class="slider_panel_photo" data-tip-type="text" data-tip-source="images/slides/banner_ImagesTablet_2.jpg" />
+        <div class="slider_panel_caption">
+            <img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />
+            <h2>THIS IS CAPTION TWO(2)</h2>
+            <p>Atlantis Radio 20 years of great music Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_Images_3.png" class="slider_panel_photo" data-tip-type="text" data-tip-source="images/slides/banner_ImagesTablet_3.jpg" />
+        <div class="slider_panel_caption">
+            <img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />
+            <h2>THIS IS CAPTION THREE(3)</h2>
+            <p>Your Adult Alternative STATION Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_Images_4.png" class="slider_panel_photo" data-tip-type="text" data-tip-source="images/slides/banner_ImagesTablet_4.jpg" />
+        <div class="slider_panel_caption">
+            <img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />
+            <h2>THIS IS CAPTION FOUR(4)</h2>
+            <p>24 : 00 HOURS Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_Images_5.png" class="slider_panel_photo" data-tip-type="text" data-tip-source="images/slides/banner_ImagesTablet_5.jpg" />
+        <div class="slider_panel_caption">
+            <img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />
+            <h2>THIS IS CAPTION FIVE(5)</h2>
+            <p>The Station With FLAVOR Duis autem vel eum iriure dolor in hendrerit in vulputate velit esse molestie consequat, vel illum dolore eu feugiat nulla facilisis.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>
+    
+    <div class="slider_panel">
+        <img src="images/slides/banner_Images_6.png" class="slider_panel_photo" data-tip-type="text" data-tip-source="images/slides/banner_ImagesTablet_6.jpg" />
+        <div class="slider_panel_caption">
+            <img src="images/template/flag_italy.jpg" class="slider_flag" width="20" height="13" />
+            <h2>THIS IS CAPTION SIX(6)</h2>
+            <p>MUSIC WITH CLASS At vero eos et accusam et justo duo dolores et ea rebum. Stet clita kasd gubergren, no sea takimata sanctus est Lorem ipsum dolor sit amet.</p>
+            <p>Click <a href="#">here</a> to read more....</p>
+        </div>
+    </div>-->

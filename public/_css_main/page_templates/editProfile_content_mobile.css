@@ -1,0 +1,365 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* mobile styles */
+@media only screen and (max-width: 480px){
+	
+/*CONTENT SECTION*/
+.profilePic_content{
+	background: #fff;
+	margin: 30px 0;
+	padding: 2%;
+	font: .8em Georgia, 'Times New Roman', Times, serif;
+	border:1px solid #ccc;
+	overflow: auto;
+	}
+.profilePic_content input, .profilePic_content textarea{
+	font-size: 1em;
+	}
+	
+	
+	
+	
+div#custom_checkbox{
+	display: none;
+	}
+.profilePic_content section fieldset span.comp_info:last-child{
+	//width: 662px;
+	}
+.profilePic_content section span.comp_info{
+	position: relative;
+	display: block;
+	float: left;
+	width: 95%;
+	//border: 1px solid red;
+	}
+.profilePic_content section .optional div.group_checkbox{
+	position: absolute;
+	right: 0;
+	display: none;
+	width: 130px;
+	height: 50px;
+	}
+.profilePic_content section .optional .checkbox_container{
+	position: relative;
+	float: right;
+	width: 40px;
+	height: 40px;
+	cursor: pointer;	
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	}
+.profilePic_content section .optional .checkbox_container:first-child{
+	margin-left: 10px;
+	}
+
+/* Tooltip rules */
+.profilePic_content section .optional .checkbox_container .tooltip_text{
+	position: absolute;
+	top: -70px;
+	left: 50%;
+	width: 120px;
+	background-color: #000;
+	color: #fff;
+	padding: 10px;
+	text-align: center;
+	border-radius: 10px;
+	visibility: hidden;
+	z-index: 1;
+	margin-left: -75px;
+
+	opacity: 0;
+	transition: opacity 1s;
+	}
+/* Show little arrow */
+.profilePic_content section .optional .checkbox_container .tooltip_text:after{
+	content: "";
+	position: absolute;
+	top: 100%;
+	left: 50%;
+	margin-left: -5px;
+	border-width: 8px;
+	border-style: solid;
+	border-color: #555 transparent transparent transparent;
+	}
+.profilePic_content section .optional .checkbox_container:hover .tooltip_text{
+	visibility: visible;
+	opacity: 1;
+	}
+
+/* Checkbox rules */
+.profilePic_content section .optional:hover > div.group_checkbox{
+	display: block;
+	}
+.profilePic_content section .optional .checkbox_container input{
+	position: absolute;
+	top: 10px;
+	right: 10px;
+	opacity: 1;
+	cursor: pointer;
+	}
+.profilePic_content section .optional .checkbox_checkmark{
+	position: absolute;
+	top: 0;
+	right: 0;
+	background-color: #ddd;
+	height: 30px;
+	width: 30px;
+	border-radius: 10px;
+	}
+.profilePic_content .optional .checkbox_container:hover input ~ .checkbox_checkmark{
+	background-color: #666;
+	}
+.profilePic_content .optional .checkbox_container input:checked ~ .checkbox_checkmark{
+	//background-color: #2196F3;
+	background-color: #666;
+	}
+.profilePic_content section .optional .checkbox_container .checkbox_checkmark:after{
+	content: "";
+	position: absolute;
+	display: none;
+	}
+.profilePic_content .optional input:checked ~ .checkbox_checkmark:after{
+	display: block;
+	}
+.profilePic_content .optional .checkbox_container .checkbox_checkmark:after{
+	right: 10px;
+	top: 5px;
+	width: 5px;
+	height: 10px;
+	border: solid white;
+	border-width: 0 3px 3px 0;
+	-webkit-transform: rotate(45deg);
+	-ms-transform: rotate(45deg);
+	transform: rotate(45deg);
+	}
+
+	
+	
+	
+	
+	
+	
+.profilePic_content section form div.profilePic{
+	position: relative;
+	width: 100px;
+	height: 80px;
+	background-repeat: no-repeat;
+	background-size: 100px 100px;
+	border: 10px solid #999;
+	margin-bottom: 80px;
+	}
+.profilePic_content section form div.profilePic:hover:after{
+	width: 94px;
+    font-size: .7em;
+	padding: 3px;
+	}
+.profilePic_content section form div.profilePic:hover:after, .profilePic_content section div.comp_img_container:hover:after{
+	content: attr(title);
+	display: block;
+	position: absolute;
+	left: 0;
+	top: 0;
+	background: rgba(255, 255, 255, .7);
+	color: #000;
+    font-family: 'Cantarell', sans-serif, helvetica;
+	font-weight: bold;
+	text-align: center;
+	z-index: 500;
+	}
+.profilePic_content section div.profilePic input[type=file]{
+	display: block;
+	height: 100%;
+	width: 100px;
+	opacity: 0;
+	margin-bottom: 15px;
+	cursor: pointer;
+	//background: yellow;
+	}
+.profilePic_content section div.profilePic p{
+	display: block;
+	width: 150;
+    font: .7em 'Cantarell', sans-serif, helvetica;
+	//border: 1px solid green;
+	}
+.profilePic_content section div.profilePic p label{
+	cursor: pointer;
+	}
+	
+.profilePic_content section form{
+	//background: #ccc;
+	//width: 60%;
+	//border: solid 1px #999;
+	margin: 20px 0;
+	padding: 20px;
+	}
+.profilePic_content section input[type=text],
+.profilePic_content section input[type=email],
+.profilePic_content section input[type=tel],
+.profilePic_content section input[type=url],
+.profilePic_content section textarea{
+	//margin: 3px 10px;
+	//padding: 10px 15px;
+	margin: 1% 1.5%;
+	padding: 2%;
+	background: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+    outline:0;
+	}
+.profilePic_content section input[type=text],
+.profilePic_content section input[type=email],
+.profilePic_content section input[type=tel],
+.profilePic_content section input[type=url]{
+	//background: red;
+	//width: 300px;
+	width: 93%;
+	}
+.profilePic_content section textarea{
+	//width: 652px;
+	width: 94.2%;
+	height: 120px;
+	margin: 0 5px;
+	}
+	
+.profilePic_content section input[type=submit]{
+	margin: 3px 10px;
+	padding: 10px 15px;
+	width: 95%;
+	background: #999;
+	color: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+	cursor: pointer;
+    outline:0;
+	}
+.profilePic_content section input[type=submit]:hover{
+	border: 1px solid #666;
+	background: #666;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+.profilePic_content section fieldset{
+	//width: 95%;
+	margin-top: 50px;
+	padding: 0;
+	border: 1px solid #66;
+	}
+.profilePic_content section legend{
+	background: #666;
+	color: #fff;
+	letter-spacing: 12px;
+	padding: 10px;
+	}
+.profilePic_content section fieldset div, .profilePic_content section fieldset span.comp_info{
+	float: left;
+	}
+
+
+
+
+
+
+.profilePic_content section div.comp_info_container{
+	//width: 720px;
+	//width: 75%;
+	//border: 1px solid #eee;
+	}
+.profilePic_content section div.comp_img_container{
+	position: relative;
+	//background-image: url(../../_images/atl_logo.png);
+	background-repeat: no-repeat;
+	background-position: 0 0;
+	background-size: 100% 100%;
+	//width: 25%;
+	height: 100px;
+	margin: 20px 0 50px 20px;
+	}
+.profilePic_content section div.comp_img_container:hover:after{
+	/* All rules here are above sharing one rule with profile pic */
+	width: 100%;
+    font-size: 1em;
+	padding: 5px;
+	}
+.profilePic_content section div.comp_img_container input[type=file]{
+	display: block;
+	width: 210px;
+	height: 100px;
+	opacity: 0;
+	margin-bottom: 15px;
+	cursor: pointer;
+	}
+.profilePic_content section div.comp_img_container span.radio_txt{
+	float: left;
+	display: block;
+	width: 50px;
+	margin-right: 10px;
+	}
+.profilePic_content section div.comp_img_container label{
+	position: relative;
+	display: block;
+	float: left;
+	width: 30px;
+	height: 30px;
+	padding-left: 35px;
+	margin-right: 10px;
+	//background: red;
+	cursor: pointer;
+	-webkit-user-select: none;
+	-moz-user-select: none;
+	-ms-user-select: none;
+	user-select: none;
+	}
+.profilePic_content section div.comp_img_container input[type=radio]{
+	position: absolute;
+	opacity: 0;
+	cursor: pointer;
+	}
+.profilePic_content section div.comp_img_container span.radio_checkmark{
+	position: absolute;
+	top: 0;
+	left: 0;
+	height: 25px;
+	width: 25px;
+	background-color: #ddd;
+	border-radius: 5px;
+	}
+.profilePic_content section div.comp_img_container label:hover input[type=radio] ~ span.radio_checkmark{
+	background-color: #666;
+	}
+.profilePic_content section div.comp_img_container label input[type=radio]:checked  ~ span.radio_checkmark{
+	background-color: #666;
+	}
+.profilePic_content section div.comp_img_container label span.radio_checkmark:after{
+	content: "";
+	position: absolute;
+	display: none;
+	}
+.profilePic_content section div.comp_img_container label input[type=radio]:checked  ~ span.radio_checkmark:after{
+	display: block;
+	}
+.profilePic_content section div.comp_img_container label span.radio_checkmark:after{
+	top: 9px;
+	left: 9px;
+	width: 8px;
+	height: 8px;
+	border-radius: 50%;
+	background: white;
+	}
+	
+	
+/* DONT TAKE THIS OFF */
+.success_message{
+	color: green;
+	font-style: italic;
+	}
+.fail_message{
+	font-style: italic;
+	color: red;
+	}
+
+}

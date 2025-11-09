@@ -1,0 +1,412 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* desktop */
+@media only screen and (min-width: 769px){
+
+/*CONTENT SECTION*/
+.content{
+	overflow: auto;
+	margin: 0 0 30px 0;
+	//padding: 10px 5px;
+	padding: 2%;
+	//background: rgba(221, 221, 221, .5);
+	background: rgba(255, 255, 255, .7);
+	//border: 1px solid #ccc;
+	}
+.content h3.home_caption{
+	background: #fff;
+	margin-bottom: 10px;
+	padding: 10px 15px;
+	//border: 2px dotted red;
+	//clear: both;
+	}
+.content div.subCont_group{
+	//background: #fff;
+	color: #777;
+	//margin-bottom: 15px;
+	margin: 20px 0 10px 0;
+	letter-spacing: .8px;
+	word-spacing: 5px;
+	//border: 1px solid red;
+	}
+.content a.subCont_link{
+	display: block;
+	
+	background: limegreen;
+    transition: background .5s ease-out;
+    -o-transition: background .5s ease-out;
+    -moz-transition: background .5s ease-out;
+    -webkit-transition: background .5s ease-out;
+	
+	color: #fff;
+	width: 500px;
+	font-size: 1.3em;
+	margin: 0 auto;
+	padding: 20px 10px;
+	border-radius: 10px;
+	text-align: center;
+	}
+.content a.subCont_link:hover{
+	background: rgba(102, 102, 102, .5);
+	
+    transition: background .5s ease-out;
+    -o-transition: background .5s ease-out;
+    -moz-transition: background .5s ease-out;
+    -webkit-transition: background .5s ease-out;
+	}
+
+.content div.subCont_group a.one,
+.content div.subCont_group a.two,
+.content div.subCont_group a.three,
+.content div.subCont_group a.four,
+.content div.subCont_group a.five,
+.content div.subCont_group a.six{
+	display: block;
+	text-decoration: none;
+	}
+.content div.subCont_group a.one:hover,
+.content div.subCont_group a.two:hover,
+.content div.subCont_group a.three:hover,
+.content div.subCont_group a.four:hover,
+.content div.subCont_group a.five:hover,
+.content div.subCont_group a.six:hover{
+	//background: rgba(123, 121, 143, .1);
+	color: green;
+	border: 1px solid green;
+	}
+	
+	
+	
+	
+	
+	
+/* ONE SUBCONTENT GROUP STYLES */
+.content div.subCont_group .one{
+	//float: left;
+	background: #fff;
+	width: 96.8%;
+	
+	font-size: 1.5em;
+	padding: 1.5%;
+	border: 1px solid #ccc;
+	}
+.content div.subCont_group .one div{
+	float: left;
+	height: 350px;
+	}
+.content div.subCont_group .one div.infoMinus_img{
+	width: 99%
+	}
+.content div.subCont_group .one div.infoPlus_img{
+	width: 48.8%;
+	}
+.content div.subCont_group .one div.info{
+	position: relative;
+	margin-right: 2%;
+	vertical-align: bottom;
+	overflow: auto;
+	}
+.content div.subCont_group .one div.info p{
+	position: absolute;
+	top: 50%;
+	//left: 50%;
+	margin: 0;
+	transform: translate(0, -50%);
+	//border: 1px solid #ccc;
+	}
+.content div.subCont_group .one div.info_img{
+	/* position prop. for hover:after */
+	position: relative;
+	
+	width: 49.2%;
+	//width: 493px;
+	
+	background-repeat: no-repeat;
+	//background-size: 100% 100%;
+	}
+.content div.subCont_group .one div.info_img:hover:after{
+	content: attr(alt);
+	position: absolute;
+	display: block;
+	width: 500px;
+	left: 0;
+	bottom: 0;
+	line-height: 20px;
+	background: rgba(255, 255, 255, .5);
+	color: #000;
+	padding: 10px;
+	z-index: 500;
+	}
+	
+	
+	
+	
+	
+	
+/* TWO SUBCONTENT GROUP STYLES */
+.content div.subCont_group .two{
+	float: left;
+	background: #fff;
+	width: 47%;
+	
+	font-size: 1.3em;
+	margin-right: 1.5%;
+	padding: 1%;
+	border: 1px solid #ccc;
+	}
+.content div.subCont_group .two:nth-child(2){
+	margin-right: 0;
+	}
+.content div.subCont_group .two div{
+	float: left;
+	height: 200px;
+	}
+.content div.subCont_group .two div.infoMinus_img{
+	width: 99%;
+	}
+.content div.subCont_group .two div.infoPlus_img{
+	width: 48.8%;
+	}
+.content div.subCont_group .two div.info{
+	margin-right: 2%;
+	overflow: auto;
+	}
+.content div.subCont_group .two div.info_img{
+	/* position prop. for hover:after */
+	position: relative;
+	
+	width: 49.2%;
+	//width: 239px;
+	
+	background-repeat: no-repeat;
+	//background-size: 100% 100%;
+	}
+.content div.subCont_group .two div.info_img:hover:after{
+	content: attr(alt);
+	position: absolute;
+	display: block;
+	width: 230px;
+	left: 0;
+	bottom: 0;
+	line-height: 20px;
+	background: rgba(255, 255, 255, .5);
+	color: #000;
+	padding: 10px;
+	z-index: 500;
+	}
+	
+	
+	
+	
+	
+	
+/* THREE SUBCONTENT GROUP STYLES */
+.content div.subCont_group .three{
+	float: left;
+	background: #fff;
+	width: 30.4%;
+	//width: 315px;
+	
+	font-size: 1.2em;
+	margin-right: 1.1%;
+	padding: 1%;
+	border: .03em solid #ccc;
+	}
+.content div.subCont_group .three:nth-child(3){
+	margin-right: 0;
+	}
+.content div.subCont_group .three div.infoMinus_img{
+	height: 300px;
+	}
+.content div.subCont_group .three div.infoPlus_img{
+	height: 100px;
+	}
+.content div.subCont_group .three div.info{
+	/* width already displaying block */
+	overflow: auto;
+	}
+.content div.subCont_group .three div.info_img{
+	/* position prop. for hover:after */
+	position: relative;
+	
+	background-repeat: no-repeat;
+	//background-size: 100% 100%;
+	height: 200px;
+	}
+.content div.subCont_group .three div.info_img:hover:after{
+	content: attr(alt);
+	position: absolute;
+	display: block;
+	width: 305px;
+	left: 0;
+	bottom: 0;
+	line-height: 20px;
+	background: rgba(255, 255, 255, .5);
+	color: #000;
+	padding: 10px;
+	z-index: 500;
+	}
+	
+	
+	
+	
+	
+	
+/* FOUR SUBCONTENT GROUP STYLES */
+.content div.subCont_group .four{
+	float: left;
+	background: #fff;
+	width: 47%;
+	
+	font-size: 1.3em;
+	margin: 0 1.5% 10px 0;
+	padding: 1%;
+	border: 1px solid #ccc;
+	}
+.content div.subCont_group .four:nth-child(2n+2){
+	margin-right: 0;
+	//border: 1px solid red;
+	}
+.content div.subCont_group .four div{
+	float: left;
+	height: 200px;
+	}
+.content div.subCont_group .four div.infoMinus_img{
+	width: 99%;
+	}
+.content div.subCont_group .four div.infoPlus_img{
+	width: 48.8%;
+	}
+.content div.subCont_group .four div.info{
+	margin-right: 2%;
+	overflow: auto;
+	}
+.content div.subCont_group .four div.info_img{
+	/* position prop. for hover:after */
+	position: relative;
+	width: 49.2%;
+	//width: 239px;
+	
+	background-repeat: no-repeat;
+	//background-size: 100% 100%;
+	}
+.content div.subCont_group .four div.info_img:hover:after{
+	content: attr(alt);
+	position: absolute;
+	display: block;
+	width: 230px;
+	left: 0;
+	bottom: 0;
+	line-height: 20px;
+	background: rgba(255, 255, 255, .5);
+	color: #000;
+	padding: 10px;
+	z-index: 500;
+	}
+	
+	
+	
+	
+	
+	
+/* FIVE SUBCONTENT GROUP STYLES */
+.content div.subCont_group .five{
+	float: left;
+	background: #fff;
+	width: 16.9%;
+	//width: 171px;
+	
+	font-size: 1.2em;
+	margin-right: 1.1%;
+	padding: 1%;
+	border: 1px solid #fff;
+	}
+.content div.subCont_group .five:nth-child(5){
+	margin-right: 0;
+	}
+.content div.subCont_group .five div.infoMinus_img{
+	height: 200px;
+	}
+.content div.subCont_group .five div.infoPlus_img{
+	height: 100px;
+	}
+.content div.subCont_group .five div.info{
+	/* width already displaying block */
+	margin-bottom: 5px;
+	overflow: auto;
+	}
+.content div.subCont_group .five div.info_img{
+	/* position prop. for hover:after */
+	position: relative;
+	
+	background-repeat: no-repeat;
+	//background-size: 100% 100%;
+	height: 100px;
+	}
+.content div.subCont_group .five div.info_img:hover:after{
+	content: attr(alt);
+	position: absolute;
+	display: block;
+	width: 160px;
+	left: 0;
+	bottom: 0;
+	line-height: 20px;
+	background: rgba(255, 255, 255, .5);
+	color: #000;
+	padding: 10px;
+	z-index: 500;
+	}
+	
+	
+	
+	
+	
+	
+/* SIX SUBCONTENT GROUP STYLES */
+.content div.subCont_group .six{
+	float: left;
+	background: #fff;
+	width: 30.4%;
+	
+	font-size: 1.2em;
+	margin: 0 1.1% 10px 0;
+	padding: 1%;
+	border: 1px solid #ccc;
+	}
+.content div.subCont_group .six:nth-child(3n+3){
+	margin-right: 0;
+	}
+.content div.subCont_group .six div.infoMinus_img{
+	height: 300px;
+	}
+.content div.subCont_group .six div.infoPlus_img{
+	height: 100px;
+	}
+.content div.subCont_group .six div.info{
+	/* width already displaying block */
+	overflow: auto;
+	}
+.content div.subCont_group .six div.info_img{
+	/* position prop. for hover:after */
+	position: relative;
+	
+	background-repeat: no-repeat;
+	background-size: 100% 100%;
+	height: 200px;
+	}
+.content div.subCont_group .six div.info_img:hover:after{
+	content: attr(alt);
+	position: absolute;
+	display: block;
+	width: 305px;
+	left: 0;
+	bottom: 0;
+	line-height: 20px;
+	background: rgba(255, 255, 255, .5);
+	color: #000;
+	padding: 10px;
+	z-index: 500;
+	}
+	
+}

@@ -1,0 +1,82 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* desktop */
+@media only screen and (min-width: 769px){
+
+/*CONTENT SECTION*/
+div#page8_content{
+	float: left;
+	background: rgba(255, 255, 255, .7);
+	width: 72.6%;
+	//width: 784px;
+	font-size: 1.1em;
+	margin: 0 0 30px 0;
+	padding: 10px 5px;
+	}
+	
+
+div#page8_content div.subCont_group{
+	margin-bottom: 50px;
+	//border-bottom: 1px solid red;
+	}
+div#page8_content div.subCont_group:last-child{
+	margin-bottom: 0;
+	}
+div#page8_content div.subCont_group h3{
+	background: #ccc;
+	margin-bottom: 10px;
+	padding: 2%;
+	}
+	
+div#page8_content div.subCont_group .subCont{
+	display: block;
+	background-color: #fff;
+	color: #444;
+	//background-size: 100%;
+	background-repeat: no-repeat;
+	margin-bottom: 10px;
+	padding: 10px;
+	border: 1px solid #ccc;
+	/* For spreading of image */
+	overflow: hidden;
+	}
+div#page8_content div.subCont_group .subCont div.infoMinus_img{
+	//width: 99%;
+	}
+div#page8_content div.subCont_group .subCont div.infoPlus_img{
+	width: 50%;
+	}
+div#page8_content div.subCont_group .subCont:last-child{
+	margin-bottom: 0;
+	}
+div#page8_content div.subCont_group .subCont div.info{
+	background: rgba(255, 255, 255, .8);
+	font-size: 1.3em;
+	height: 170px;
+	//height: 190px;
+	line-height: 40px;
+	padding: 10px;
+	overflow: auto;
+	}
+div#page8_content div.subCont_group a.subCont_link{
+	display: block;
+	background: #fff;
+	//margin-bottom: 40px;
+	padding: 10px;
+	text-align: center;
+	border: 1px solid #ccc;
+	}
+div#page8_content div.subCont_group a.subCont_link:hover{
+	color: limegreen;
+	}
+div#page8_content div.subCont_group a.subCont_link:hover, div#page8_content div.subCont_group a.subCont:hover{
+	text-decoration: underline;
+	border: 1px solid limegreen;
+	}
+div#page8_content div.subCont_group a.subCont:hover ~ a.subCont_link{
+	border: 1px solid limegreen;
+	color: limegreen;
+	}
+
+}

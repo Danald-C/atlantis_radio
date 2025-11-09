@@ -1,0 +1,84 @@
+@charset "utf-8";
+/* CSS Document */
+
+/* tablet styles */
+@media only screen and (min-width: 481px) and (max-width: 768px){
+
+/*CONTENT SECTION*/
+.signup_content{
+	background: #fff;
+	//width: 1090px;
+	//width: 95.8%;
+	font: 1em Georgia, 'Times New Roman', Times, serif;
+	margin: 30px 0 30px 0;
+	padding: 2%;
+	border:1px solid #ccc;
+	overflow: auto;
+	/*background: yellow;*/
+	}
+
+	
+.signup_content section form{
+	//background: #ccc;
+	//width: 60%;
+	margin: 20px 0;
+	padding: 20px;
+	}
+.signup_content section fieldset {
+	//background-color: #b9c5c5;
+	//width: 730px;
+	width: 95%;
+	margin-bottom: 50px;
+	padding-top: 20px;
+	padding-bottom: 20px;
+	border: solid 1px #b9c5c5;
+	}
+.signup_content section legend {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 0.8em;
+	text-transform: uppercase;
+	background-color: #b9c5c5;
+	letter-spacing: 0.1em;
+	color: #000;
+	margin-top: -5px;
+	padding: 5px 10px;
+	}
+.signup_content section input[type=text], .signup_content section input[type=email], .signup_content section input[type=tel], .signup_content section input[type=password]{
+	font-family: Bitter, "Helvetica", Georgia, Times, Times New Roman, serif;
+	font-size: 1em;
+	//width: 220px;
+	width: 90%;
+	padding: .5em 1em;
+	margin: 10px;
+	color:#000;
+	background:#ffffff;
+	border: solid 1px #ccc;
+	}
+.signup_content section input[type=submit]{
+	margin: 3px 10px;
+	padding: 10px 15px;
+	width: 90%;
+	background: #999;
+	color: #fff;
+	border: 1px solid #999;
+	border-radius: 7px;
+	cursor: pointer;
+    outline:0;
+	}
+.signup_content section input[type=submit]:hover{
+	border: 1px solid #666;
+	background: #666;
+    transition: background-color 1s ease-out;
+    -o-transition: background-color 1s ease-out;
+    -moz-transition: background-color 1s ease-out;
+    -webkit-transition: background-color 1s ease-out;
+	}
+.signup_content section .signup_Checkbox{
+	margin:0;
+	width:50px;
+	border:5px solid orange;
+	color:#ffffff;
+    font:1.2em 'lucida sans', 'trebuchet MS', 'Tahoma', "helvetica", 'verdena';
+	}
+
+}
